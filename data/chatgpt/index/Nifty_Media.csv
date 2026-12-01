@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-11-30,Nifty Media,INDEX,,,1679.95,1690.4,1662.0,1666.7,,18578403.0,
 2026-11-27,Nifty Media,INDEX,,,1663.35,1683.95,1660.25,1674.55,,13705846.0,
 2026-11-26,Nifty Media,INDEX,,,1666.75,1674.2,1653.9,1665.75,,20720758.0,
 2026-11-25,Nifty Media,INDEX,,,1738.35,1740.75,1661.1,1671.5,,33745675.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-05,Nifty Media,INDEX,,,2348.05,2348.05,2286.9,2323.75,,132114455.0,
 2023-12-04,Nifty Media,INDEX,,,2376.8,2384.85,2331.7,2337.3,,145388151.0,
 2023-12-01,Nifty Media,INDEX,,,2310.6,2375.5,2310.05,2355.65,,232232911.0,
-2023-11-30,Nifty Media,INDEX,,,2301.0,2308.0,2279.6,2296.55,,96724009.0,
-2023-11-29,Nifty Media,INDEX,,,2297.4,2305.3,2266.65,2285.85,,104684663.0,
-2023-11-28,Nifty Media,INDEX,,,2291.45,2301.65,2285.8,2288.85,,59639264.0,

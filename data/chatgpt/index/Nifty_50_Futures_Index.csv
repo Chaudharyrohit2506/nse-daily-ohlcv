@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-11-30,Nifty 50 Futures Index,INDEX,,,,,,6290.56,,,
 2026-11-27,Nifty 50 Futures Index,INDEX,,,,,,6185.65,,,
 2026-11-26,Nifty 50 Futures Index,INDEX,,,,,,6265.1,,,
 2026-11-25,Nifty 50 Futures Index,INDEX,,,,,,6242.86,,,
@@ -733,6 +734,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-05,Nifty 50 Futures Index,INDEX,,,,,,6118.57,,,
 2023-12-04,Nifty 50 Futures Index,INDEX,,,,,,6076.58,,,
 2023-12-01,Nifty 50 Futures Index,INDEX,,,,,,5952.78,,,
-2023-11-30,Nifty 50 Futures Index,INDEX,,,,,,5922.23,,,
-2023-11-29,Nifty 50 Futures Index,INDEX,,,,,,5918.4,,,
-2023-11-28,Nifty 50 Futures Index,INDEX,,,,,,5860.57,,,
