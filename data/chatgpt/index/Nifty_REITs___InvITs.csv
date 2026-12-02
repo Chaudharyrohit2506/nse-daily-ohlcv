@@ -1,4 +1,6 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-02,Nifty REITs & InvITs,INDEX,,,,,,1375.61,,12073570.0,
+2026-12-01,Nifty REITs & InvITs,INDEX,,,,,,1374.6,,8385952.0,
 2026-11-30,Nifty REITs & InvITs,INDEX,,,,,,1376.57,,13153230.0,
 2026-11-27,Nifty REITs & InvITs,INDEX,,,,,,1383.55,,8190706.0,
 2026-11-26,Nifty REITs & InvITs,INDEX,,,,,,1381.93,,6596638.0,
@@ -734,4 +736,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-06,Nifty REITs & InvITs,INDEX,,,,,,969.51,,4915909.0,
 2023-12-05,Nifty REITs & InvITs,INDEX,,,,,,991.46,,4457691.0,
 2023-12-04,Nifty REITs & InvITs,INDEX,,,,,,993.67,,3787336.0,
-2023-12-01,Nifty REITs & InvITs,INDEX,,,,,,996.7,,3345339.0,
