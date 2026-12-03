@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-03,NIFTY Alpha Low-Volatility 30,INDEX,,,27001.0,27009.1,26681.55,26883.1,,106038472.0,
 2026-12-02,NIFTY Alpha Low-Volatility 30,INDEX,,,27089.15,27102.0,26818.35,26925.75,,94089435.0,
 2026-12-01,NIFTY Alpha Low-Volatility 30,INDEX,,,27325.8,27344.6,27102.45,27127.9,,132456382.0,
 2026-11-30,NIFTY Alpha Low-Volatility 30,INDEX,,,27077.35,27394.85,27035.6,27394.85,,183068125.0,
