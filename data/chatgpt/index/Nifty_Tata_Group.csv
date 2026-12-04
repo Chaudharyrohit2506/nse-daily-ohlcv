@@ -95,4 +95,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-07,Nifty Tata Group,INDEX,,,,,,15854.38,,217186199.0,
 2023-12-06,Nifty Tata Group,INDEX,,,,,,15753.88,,126974068.0,
 2023-12-05,Nifty Tata Group,INDEX,,,,,,15526.26,,95681413.0,
-2023-12-04,Nifty Tata Group,INDEX,,,,,,15427.15,,99233090.0,

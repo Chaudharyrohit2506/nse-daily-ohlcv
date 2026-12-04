@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-04,Nifty Small Finance Banks & Microfinance Institutions,INDEX,,,,,,1111.54,,41549495.0,
 2026-12-03,Nifty Small Finance Banks & Microfinance Institutions,INDEX,,,,,,1119.1,,44652366.0,
 2026-12-02,Nifty Small Finance Banks & Microfinance Institutions,INDEX,,,,,,1135.84,,44040060.0,
 2026-12-01,Nifty Small Finance Banks & Microfinance Institutions,INDEX,,,,,,1144.99,,40389237.0,

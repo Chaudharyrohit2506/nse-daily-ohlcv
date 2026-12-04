@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-04,NIFTY Alpha Quality Value Low-Volatility 30,INDEX,,,20081.05,20094.3,19927.9,20039.2,,115049075.0,
 2026-12-03,NIFTY Alpha Quality Value Low-Volatility 30,INDEX,,,20151.3,20153.95,19924.15,20066.85,,124792042.0,
 2026-12-02,NIFTY Alpha Quality Value Low-Volatility 30,INDEX,,,20228.6,20240.8,20010.7,20075.15,,124539465.0,
 2026-12-01,NIFTY Alpha Quality Value Low-Volatility 30,INDEX,,,20367.1,20370.9,20245.4,20264.85,,155276048.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-07,NIFTY Alpha Quality Value Low-Volatility 30,INDEX,,,,,,16096.39,,141257610.0,
 2023-12-06,NIFTY Alpha Quality Value Low-Volatility 30,INDEX,,,,,,16093.25,,170799393.0,
 2023-12-05,NIFTY Alpha Quality Value Low-Volatility 30,INDEX,,,,,,15945.17,,158269334.0,
-2023-12-04,NIFTY Alpha Quality Value Low-Volatility 30,INDEX,,,,,,15896.76,,210829704.0,

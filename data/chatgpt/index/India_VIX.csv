@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-04,India VIX,INDEX,,,15.3125,16.0325,14.34,15.06,,,
 2026-12-03,India VIX,INDEX,,,16.095,16.095,14.53,15.31,,,
 2026-12-02,India VIX,INDEX,,,15.7725,16.325,14.4875,16.1,,,
 2026-12-01,India VIX,INDEX,,,16.155,16.205,15.0375,15.77,,,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-07,India VIX,INDEX,,,13.74,13.74,12.545,12.67,,,
 2023-12-06,India VIX,INDEX,,,13.4575,14.0875,12.6875,13.74,,,
 2023-12-05,India VIX,INDEX,,,12.9925,13.8825,11.475,13.46,,,
-2023-12-04,India VIX,INDEX,,,12.3825,13.16,11.34,12.99,,,
