@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-07,Nifty India Infrastructure & Logistics,INDEX,,,11797.45,11799.4,11715.8,11798.25,,618842554.0,
 2026-12-04,Nifty India Infrastructure & Logistics,INDEX,,,11872.35,11872.35,11715.3,11793.85,,609170568.0,
 2026-12-03,Nifty India Infrastructure & Logistics,INDEX,,,11894.25,11912.85,11793.45,11866.3,,888456638.0,
 2026-12-02,Nifty India Infrastructure & Logistics,INDEX,,,11937.6,11947.25,11798.45,11844.15,,671025200.0,

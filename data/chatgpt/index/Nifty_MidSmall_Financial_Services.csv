@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-07,Nifty MidSmall Financial Services,INDEX,,,22591.05,22618.15,22326.1,22532.75,,175492328.0,
 2026-12-04,Nifty MidSmall Financial Services,INDEX,,,22374.65,22566.0,22123.0,22553.45,,305253959.0,
 2026-12-03,Nifty MidSmall Financial Services,INDEX,,,22576.95,22577.65,22267.0,22410.65,,180190701.0,
 2026-12-02,Nifty MidSmall Financial Services,INDEX,,,22761.9,22763.55,22371.75,22484.6,,164331878.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-12,Nifty MidSmall Financial Services,INDEX,,,,,,12819.71,,933349334.0,
 2023-12-11,Nifty MidSmall Financial Services,INDEX,,,,,,12812.0,,415615936.0,
 2023-12-08,Nifty MidSmall Financial Services,INDEX,,,,,,12764.04,,392193518.0,
-2023-12-07,Nifty MidSmall Financial Services,INDEX,,,,,,12777.78,,592119542.0,
-2023-12-06,Nifty MidSmall Financial Services,INDEX,,,,,,12846.5,,351495944.0,
-2023-12-05,Nifty MidSmall Financial Services,INDEX,,,,,,12821.1,,378870616.0,

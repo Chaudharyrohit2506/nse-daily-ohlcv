@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-07,Nifty India Defence,INDEX,,,9689.8,9737.6,9611.8,9672.15,,25557344.0,
 2026-12-04,Nifty India Defence,INDEX,,,9774.8,9785.95,9632.8,9675.45,,46210793.0,
 2026-12-03,Nifty India Defence,INDEX,,,9692.5,9784.45,9667.7,9756.3,,45071196.0,
 2026-12-02,Nifty India Defence,INDEX,,,9674.05,9711.05,9582.2,9646.95,,35068328.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-12,Nifty India Defence,INDEX,,,,,,3924.62,,27873400.0,
 2023-12-11,Nifty India Defence,INDEX,,,,,,3961.51,,32940057.0,
 2023-12-08,Nifty India Defence,INDEX,,,,,,3880.78,,36406992.0,
-2023-12-07,Nifty India Defence,INDEX,,,,,,3881.47,,62667796.0,
-2023-12-06,Nifty India Defence,INDEX,,,,,,3878.13,,55126773.0,
-2023-12-05,Nifty India Defence,INDEX,,,,,,3726.48,,38673788.0,

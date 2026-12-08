@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-07,Nifty India Defence Equal Weight,INDEX,,,,,,9095.31,,25557344.0,
 2026-12-04,Nifty India Defence Equal Weight,INDEX,,,,,,9132.74,,46210793.0,
 2026-12-03,Nifty India Defence Equal Weight,INDEX,,,,,,9164.97,,45071196.0,
 2026-12-02,Nifty India Defence Equal Weight,INDEX,,,,,,9066.43,,35068328.0,

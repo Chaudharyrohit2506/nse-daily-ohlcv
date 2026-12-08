@@ -92,6 +92,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-12,Nifty Aditya Birla Group,INDEX,,,,,,6884.38,,225571281.0,
 2023-12-11,Nifty Aditya Birla Group,INDEX,,,,,,6828.08,,306944506.0,
 2023-12-08,Nifty Aditya Birla Group,INDEX,,,,,,6718.87,,254774316.0,
-2023-12-07,Nifty Aditya Birla Group,INDEX,,,,,,6730.34,,265511698.0,
-2023-12-06,Nifty Aditya Birla Group,INDEX,,,,,,6686.45,,157218507.0,
-2023-12-05,Nifty Aditya Birla Group,INDEX,,,,,,6735.16,,276284709.0,

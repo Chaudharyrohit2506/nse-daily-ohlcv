@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-07,Nifty Core Housing,INDEX,,,15236.5,15256.75,15124.45,15256.75,,23945730.0,
 2026-12-04,Nifty Core Housing,INDEX,,,15424.3,15424.3,15174.15,15255.2,,41000964.0,
 2026-12-03,Nifty Core Housing,INDEX,,,15564.7,15578.75,15298.55,15406.75,,52977090.0,
 2026-12-02,Nifty Core Housing,INDEX,,,15626.25,15632.9,15458.9,15516.65,,23343779.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-12,Nifty Core Housing,INDEX,,,,,,13731.13,,40993666.0,
 2023-12-11,Nifty Core Housing,INDEX,,,,,,13754.48,,34780464.0,
 2023-12-08,Nifty Core Housing,INDEX,,,,,,13595.36,,46402359.0,
-2023-12-07,Nifty Core Housing,INDEX,,,,,,13638.82,,42711813.0,
-2023-12-06,Nifty Core Housing,INDEX,,,,,,13513.11,,53778115.0,
-2023-12-05,Nifty Core Housing,INDEX,,,,,,13559.7,,65649177.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-07,Nifty500 Multicap Infrastructure 50:30:20,INDEX,,,14532.4,14581.0,14459.45,14581.0,,263927421.0,
 2026-12-04,Nifty500 Multicap Infrastructure 50:30:20,INDEX,,,14639.95,14639.95,14459.55,14541.85,,283630324.0,
 2026-12-03,Nifty500 Multicap Infrastructure 50:30:20,INDEX,,,14641.55,14654.9,14521.2,14630.05,,310120326.0,
 2026-12-02,Nifty500 Multicap Infrastructure 50:30:20,INDEX,,,14721.05,14725.45,14538.35,14581.55,,310032513.0,

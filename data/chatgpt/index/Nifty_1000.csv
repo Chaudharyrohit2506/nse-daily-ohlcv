@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-07,Nifty 1000,INDEX,,,,,,5892.59,,3242513665.0,
 2026-12-04,Nifty 1000,INDEX,,,,,,5852.49,,4004095322.0,
 2026-12-03,Nifty 1000,INDEX,,,,,,5848.72,,3042626780.0,
 2026-12-02,Nifty 1000,INDEX,,,,,,5850.23,,2657944197.0,
