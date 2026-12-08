@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-08,Nifty REITs & InvITs 90:10,INDEX,,,,,,1377.23,,10196702.0,
 2026-12-07,Nifty REITs & InvITs 90:10,INDEX,,,,,,1377.43,,10654142.0,
 2026-12-04,Nifty REITs & InvITs 90:10,INDEX,,,,,,1374.74,,18961907.0,
 2026-12-03,Nifty REITs & InvITs 90:10,INDEX,,,,,,1368.73,,24852570.0,

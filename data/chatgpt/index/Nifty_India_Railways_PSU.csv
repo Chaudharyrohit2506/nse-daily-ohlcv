@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-08,Nifty India Railways PSU,INDEX,,,2528.85,2544.65,2514.25,2523.25,,100045696.0,
 2026-12-07,Nifty India Railways PSU,INDEX,,,2522.6,2528.65,2513.05,2528.45,,53426029.0,
 2026-12-04,Nifty India Railways PSU,INDEX,,,2530.1,2530.2,2494.3,2524.25,,63157294.0,
 2026-12-03,Nifty India Railways PSU,INDEX,,,2546.75,2557.25,2511.1,2521.75,,83824891.0,

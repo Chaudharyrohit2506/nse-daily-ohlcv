@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-08,Nifty500 Ahimsa,INDEX,,,,,,3751.61,,2403560038.0,
 2026-12-07,Nifty500 Ahimsa,INDEX,,,,,,3738.55,,1314730846.0,
 2026-12-04,Nifty500 Ahimsa,INDEX,,,,,,3701.46,,1826330893.0,
 2026-12-03,Nifty500 Ahimsa,INDEX,,,,,,3705.4,,1473523081.0,

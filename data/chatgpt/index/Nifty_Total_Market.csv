@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-08,Nifty Total Market,INDEX,,,13649.6,13755.9,13645.6,13684.05,,4144634160.0,
 2026-12-07,Nifty Total Market,INDEX,,,13576.95,13654.0,13551.7,13654.0,,2869143895.0,
 2026-12-04,Nifty Total Market,INDEX,,,13562.4,13588.65,13438.5,13561.15,,3722480121.0,
 2026-12-03,Nifty Total Market,INDEX,,,13608.95,13627.0,13476.2,13551.9,,2853363119.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-13,Nifty Total Market,INDEX,,,10519.55,10548.95,10453.7,10538.2,,3929188118.0,
 2023-12-12,Nifty Total Market,INDEX,,,10568.0,10573.6,10468.95,10498.0,,4512044732.0,
 2023-12-11,Nifty Total Market,INDEX,,,10518.95,10549.85,10510.25,10544.55,,3943577385.0,
-2023-12-08,Nifty Total Market,INDEX,,,10532.9,10552.8,10439.9,10504.45,,4549443668.0,

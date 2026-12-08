@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-08,Nifty Total Market Momentum Quality 50,INDEX,,,44881.7,45190.65,44802.95,45057.2,,157546318.0,
 2026-12-07,Nifty Total Market Momentum Quality 50,INDEX,,,44839.8,44888.3,44665.6,44852.65,,93935817.0,
 2026-12-04,Nifty Total Market Momentum Quality 50,INDEX,,,44871.0,44881.1,44451.4,44771.65,,94190791.0,
 2026-12-03,Nifty Total Market Momentum Quality 50,INDEX,,,44865.7,45063.8,44780.15,44973.15,,117069455.0,

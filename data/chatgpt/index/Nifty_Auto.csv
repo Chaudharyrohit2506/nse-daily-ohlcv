@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-08,Nifty Auto,INDEX,,,28195.1,28667.45,28194.35,28404.8,,53385384.0,
 2026-12-07,Nifty Auto,INDEX,,,27914.05,28206.7,27833.7,28119.35,,54339897.0,
 2026-12-04,Nifty Auto,INDEX,,,28180.1,28186.1,27795.3,27954.1,,60312453.0,
 2026-12-03,Nifty Auto,INDEX,,,28247.35,28403.6,27978.9,28128.9,,60232961.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-13,Nifty Auto,INDEX,,,17753.8,17937.15,17699.65,17917.9,,41820976.0,
 2023-12-12,Nifty Auto,INDEX,,,17927.4,17935.0,17630.65,17726.5,,40242369.0,
 2023-12-11,Nifty Auto,INDEX,,,17811.15,17885.85,17711.65,17852.3,,54237036.0,
-2023-12-08,Nifty Auto,INDEX,,,17914.95,17948.25,17663.3,17769.1,,42856813.0,

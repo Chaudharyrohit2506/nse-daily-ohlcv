@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-08,Nifty Growth Sectors 15,INDEX,,,12324.25,12555.5,12281.4,12432.15,,58341490.0,
 2026-12-07,Nifty Growth Sectors 15,INDEX,,,12116.3,12341.7,12112.25,12341.7,,50990482.0,
 2026-12-04,Nifty Growth Sectors 15,INDEX,,,12053.55,12141.55,12042.85,12082.4,,36284186.0,
 2026-12-03,Nifty Growth Sectors 15,INDEX,,,12046.25,12073.25,11910.85,12000.2,,29713502.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-13,Nifty Growth Sectors 15,INDEX,,,10342.9,10345.2,10236.05,10322.0,,57858282.0,
 2023-12-12,Nifty Growth Sectors 15,INDEX,,,10388.6,10424.5,10298.95,10332.05,,49454149.0,
 2023-12-11,Nifty Growth Sectors 15,INDEX,,,10381.45,10395.55,10340.9,10379.1,,35725401.0,
-2023-12-08,Nifty Growth Sectors 15,INDEX,,,10382.4,10405.05,10339.3,10371.95,,60469958.0,

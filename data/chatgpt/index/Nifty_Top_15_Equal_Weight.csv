@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-08,Nifty Top 15 Equal Weight,INDEX,,,10760.7,10900.75,10756.1,10770.7,,162270610.0,
 2026-12-07,Nifty Top 15 Equal Weight,INDEX,,,10697.15,10786.75,10672.75,10786.75,,112423304.0,
 2026-12-04,Nifty Top 15 Equal Weight,INDEX,,,10630.6,10729.65,10558.9,10687.25,,154374088.0,
 2026-12-03,Nifty Top 15 Equal Weight,INDEX,,,10691.15,10714.8,10554.05,10613.85,,142158856.0,
