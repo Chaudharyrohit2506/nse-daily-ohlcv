@@ -1,0 +1,2 @@
+trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-09,SWARA,EQUITY,EQ,INE1CDT01026,112.1,116.0,105.22,107.27,111.0,14887872.0,1650151399.08

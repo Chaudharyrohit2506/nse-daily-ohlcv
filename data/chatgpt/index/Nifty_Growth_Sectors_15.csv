@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-09,Nifty Growth Sectors 15,INDEX,,,12440.25,12503.3,12380.1,12466.35,,44086255.0,
 2026-12-08,Nifty Growth Sectors 15,INDEX,,,12324.25,12555.5,12281.4,12432.15,,58341490.0,
 2026-12-07,Nifty Growth Sectors 15,INDEX,,,12116.3,12341.7,12112.25,12341.7,,50990482.0,
 2026-12-04,Nifty Growth Sectors 15,INDEX,,,12053.55,12141.55,12042.85,12082.4,,36284186.0,

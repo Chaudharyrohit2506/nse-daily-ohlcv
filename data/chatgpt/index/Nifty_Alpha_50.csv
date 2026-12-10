@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-09,Nifty Alpha 50,INDEX,,,55885.1,56418.1,55879.5,56365.4,,660528668.0,
 2026-12-08,Nifty Alpha 50,INDEX,,,55779.55,56122.95,55773.4,55933.25,,1661041964.0,
 2026-12-07,Nifty Alpha 50,INDEX,,,55473.65,55813.25,55317.7,55810.6,,562669474.0,
 2026-12-04,Nifty Alpha 50,INDEX,,,55506.55,55519.4,54807.2,55462.05,,603099220.0,

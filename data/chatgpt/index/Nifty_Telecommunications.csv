@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-09,Nifty Telecommunications,INDEX,,,,,,3570.29,,307304495.0,
 2026-12-08,Nifty Telecommunications,INDEX,,,,,,3557.16,,274914992.0,
 2026-12-07,Nifty Telecommunications,INDEX,,,,,,3588.23,,342442987.0,
 2026-12-04,Nifty Telecommunications,INDEX,,,,,,3582.72,,325074498.0,

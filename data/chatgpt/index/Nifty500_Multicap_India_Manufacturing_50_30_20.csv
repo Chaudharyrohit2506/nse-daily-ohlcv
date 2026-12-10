@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-09,Nifty500 Multicap India Manufacturing 50:30:20,INDEX,,,17200.85,17241.0,17069.75,17145.8,,225830119.0,
 2026-12-08,Nifty500 Multicap India Manufacturing 50:30:20,INDEX,,,17113.1,17278.6,17112.75,17217.75,,322212588.0,
 2026-12-07,Nifty500 Multicap India Manufacturing 50:30:20,INDEX,,,16962.85,17108.55,16929.25,17108.55,,211083695.0,
 2026-12-04,Nifty500 Multicap India Manufacturing 50:30:20,INDEX,,,17041.9,17041.9,16866.9,16958.2,,241979702.0,

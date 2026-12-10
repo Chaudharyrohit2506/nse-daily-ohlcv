@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-09,Nifty500 Momentum 50,INDEX,,,55751.4,56172.9,55576.85,55758.95,,568430841.0,
 2026-12-08,Nifty500 Momentum 50,INDEX,,,55473.05,55939.95,55407.55,55835.7,,1550338354.0,
 2026-12-07,Nifty500 Momentum 50,INDEX,,,55291.0,55535.1,55064.9,55535.1,,435292905.0,
 2026-12-04,Nifty500 Momentum 50,INDEX,,,55297.6,55305.1,54666.1,55227.7,,440706122.0,

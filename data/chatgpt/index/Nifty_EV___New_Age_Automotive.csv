@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-09,Nifty EV & New Age Automotive,INDEX,,,3264.05,3283.55,3259.35,3283.55,,472170897.0,
 2026-12-08,Nifty EV & New Age Automotive,INDEX,,,3248.9,3290.1,3248.65,3268.2,,290947890.0,
 2026-12-07,Nifty EV & New Age Automotive,INDEX,,,3210.85,3244.2,3200.9,3241.85,,310858127.0,
 2026-12-04,Nifty EV & New Age Automotive,INDEX,,,3214.9,3215.4,3185.2,3210.45,,828822897.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-09,Nifty Microcap 250,INDEX,,,25306.6,25406.7,25210.05,25238.6,,542504794.0,
 2026-12-08,Nifty Microcap 250,INDEX,,,25215.0,25347.2,25197.25,25257.75,,953262162.0,
 2026-12-07,Nifty Microcap 250,INDEX,,,25169.05,25198.75,25077.75,25136.05,,931423008.0,
 2026-12-04,Nifty Microcap 250,INDEX,,,25158.55,25169.65,24936.45,25114.4,,952561122.0,
