@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-10,Nifty Housing,INDEX,,,12054.1,12127.85,11994.3,12004.9,,546652643.0,
 2026-12-09,Nifty Housing,INDEX,,,12170.4,12187.25,12052.0,12085.35,,655564932.0,
 2026-12-08,Nifty Housing,INDEX,,,12090.05,12207.45,12078.35,12169.95,,1539493015.0,
 2026-12-07,Nifty Housing,INDEX,,,12033.4,12101.4,11992.1,12101.4,,306998921.0,

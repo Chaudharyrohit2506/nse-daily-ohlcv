@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-10,Nifty NBFC,INDEX,,,,,,53107.03,,45231494.0,
 2026-12-09,Nifty NBFC,INDEX,,,,,,53587.13,,45572794.0,
 2026-12-08,Nifty NBFC,INDEX,,,,,,53496.27,,64917109.0,
 2026-12-07,Nifty NBFC,INDEX,,,,,,52979.1,,58503435.0,

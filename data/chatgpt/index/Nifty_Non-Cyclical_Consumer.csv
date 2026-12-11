@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-10,Nifty Non-Cyclical Consumer,INDEX,,,15937.3,15976.85,15817.35,15852.15,,399751230.0,
 2026-12-09,Nifty Non-Cyclical Consumer,INDEX,,,15879.2,15986.8,15829.0,15928.6,,553882205.0,
 2026-12-08,Nifty Non-Cyclical Consumer,INDEX,,,15807.65,16003.95,15803.2,15877.95,,328529624.0,
 2026-12-07,Nifty Non-Cyclical Consumer,INDEX,,,15702.35,15815.55,15671.35,15815.55,,381316004.0,

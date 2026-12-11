@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-10,Nifty 10 yr Benchmark G-Sec,INDEX,,,2658.94,2661.34,2656.75,2658.88,,,
 2026-12-09,Nifty 10 yr Benchmark G-Sec,INDEX,,,2653.56,2658.93,2651.1,2658.42,,,
 2026-12-08,Nifty 10 yr Benchmark G-Sec,INDEX,,,2652.92,2660.57,2652.8,2653.05,,,
 2026-12-07,Nifty 10 yr Benchmark G-Sec,INDEX,,,2648.31,2654.17,2644.93,2652.41,,,

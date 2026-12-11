@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-10,Nifty500 Equal Weight,INDEX,,,14747.55,14791.6,14650.05,14662.1,,2725853114.0,
 2026-12-09,Nifty500 Equal Weight,INDEX,,,14732.4,14787.1,14716.15,14750.2,,2909328292.0,
 2026-12-08,Nifty500 Equal Weight,INDEX,,,14688.2,14763.35,14685.15,14722.65,,3191371998.0,
 2026-12-07,Nifty500 Equal Weight,INDEX,,,14613.55,14672.25,14588.75,14672.25,,1937720887.0,

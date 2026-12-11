@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-10,Nifty CPSE,INDEX,,,6274.6,6289.85,6227.6,6227.6,,78001281.0,
 2026-12-09,Nifty CPSE,INDEX,,,6262.65,6328.75,6251.05,6256.7,,78627676.0,
 2026-12-08,Nifty CPSE,INDEX,,,6295.8,6296.9,6229.75,6260.8,,85411970.0,
 2026-12-07,Nifty CPSE,INDEX,,,6270.05,6332.4,6257.05,6332.4,,46462617.0,

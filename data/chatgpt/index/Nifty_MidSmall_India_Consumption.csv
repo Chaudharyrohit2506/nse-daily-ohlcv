@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-10,Nifty MidSmall India Consumption,INDEX,,,18784.7,18848.35,18640.4,18665.55,,145722640.0,
 2026-12-09,Nifty MidSmall India Consumption,INDEX,,,18863.3,18933.15,18750.15,18794.65,,190498678.0,
 2026-12-08,Nifty MidSmall India Consumption,INDEX,,,18731.9,18910.0,18731.05,18878.85,,74261517.0,
 2026-12-07,Nifty MidSmall India Consumption,INDEX,,,18650.95,18707.1,18591.15,18695.3,,51473636.0,

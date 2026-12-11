@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-10,Nifty Infrastructure,INDEX,,,9424.2,9465.8,9299.2,9311.75,,295375520.0,
 2026-12-09,Nifty Infrastructure,INDEX,,,9446.7,9491.0,9368.55,9437.65,,334662477.0,
 2026-12-08,Nifty Infrastructure,INDEX,,,9454.8,9518.15,9434.0,9457.3,,1389896355.0,
 2026-12-07,Nifty Infrastructure,INDEX,,,9422.65,9475.85,9364.15,9475.85,,188200279.0,
