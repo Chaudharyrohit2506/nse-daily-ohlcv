@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty50 TR 1x Inverse,INDEX,,,170.05,170.3,167.65,167.85,,,
 2026-12-10,Nifty50 TR 1x Inverse,INDEX,,,168.05,169.25,167.3,169.15,,,
 2026-12-09,Nifty50 TR 1x Inverse,INDEX,,,167.7,168.35,167.05,167.55,,,
 2026-12-08,Nifty50 TR 1x Inverse,INDEX,,,168.05,168.1,166.35,167.7,,,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty50 TR 1x Inverse,INDEX,,,189.2,189.5,188.3,188.55,,,
 2023-12-13,Nifty50 TR 1x Inverse,INDEX,,,190.85,192.3,190.65,190.85,,,
 2023-12-12,Nifty50 TR 1x Inverse,INDEX,,,190.0,191.35,189.8,191.0,,,
-2023-12-11,Nifty50 TR 1x Inverse,INDEX,,,190.45,190.75,189.9,190.15,,,

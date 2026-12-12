@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty100 ESG Sector Leaders,INDEX,,,4209.4,4265.3,4200.6,4259.55,,285840124.0,
 2026-12-10,Nifty100 ESG Sector Leaders,INDEX,,,4263.2,4281.1,4227.45,4231.55,,355980440.0,
 2026-12-09,Nifty100 ESG Sector Leaders,INDEX,,,4265.65,4284.0,4248.35,4271.85,,475325044.0,
 2026-12-08,Nifty100 ESG Sector Leaders,INDEX,,,4256.9,4300.1,4255.45,4267.8,,1503894689.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty100 ESG Sector Leaders,INDEX,,,3440.0,3466.2,3435.65,3460.3,,270638309.0,
 2023-12-13,Nifty100 ESG Sector Leaders,INDEX,,,3419.5,3421.4,3383.55,3411.1,,195706052.0,
 2023-12-12,Nifty100 ESG Sector Leaders,INDEX,,,3429.7,3433.45,3404.8,3414.05,,182707201.0,
-2023-12-11,Nifty100 ESG Sector Leaders,INDEX,,,3424.05,3430.15,3415.45,3428.3,,164554721.0,

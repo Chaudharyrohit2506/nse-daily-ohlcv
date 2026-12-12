@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty Composite G-sec Index,INDEX,,,3138.25,3150.06,3138.25,3146.13,,,
 2026-12-10,Nifty Composite G-sec Index,INDEX,,,3137.33,3138.58,3135.73,3137.64,,,
 2026-12-09,Nifty Composite G-sec Index,INDEX,,,3131.1,3137.13,3129.56,3136.72,,,
 2026-12-08,Nifty Composite G-sec Index,INDEX,,,3129.67,3136.97,3129.67,3130.49,,,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty Composite G-sec Index,INDEX,,,2579.84,2592.78,2579.84,2591.14,,,
 2023-12-13,Nifty Composite G-sec Index,INDEX,,,2576.51,2579.34,2576.51,2579.34,,,
 2023-12-12,Nifty Composite G-sec Index,INDEX,,,2575.16,2576.82,2575.16,2576.01,,,
-2023-12-11,Nifty Composite G-sec Index,INDEX,,,2576.27,2576.27,2574.33,2574.66,,,

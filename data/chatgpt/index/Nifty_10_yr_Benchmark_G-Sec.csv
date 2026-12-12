@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty 10 yr Benchmark G-Sec,INDEX,,,2659.4,2668.88,2659.4,2664.53,,,
 2026-12-10,Nifty 10 yr Benchmark G-Sec,INDEX,,,2658.94,2661.34,2656.75,2658.88,,,
 2026-12-09,Nifty 10 yr Benchmark G-Sec,INDEX,,,2653.56,2658.93,2651.1,2658.42,,,
 2026-12-08,Nifty 10 yr Benchmark G-Sec,INDEX,,,2652.92,2660.57,2652.8,2653.05,,,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty 10 yr Benchmark G-Sec,INDEX,,,2213.81,2225.07,2213.81,2223.46,,,
 2023-12-13,Nifty 10 yr Benchmark G-Sec,INDEX,,,2210.95,2213.99,2210.95,2213.38,,,
 2023-12-12,Nifty 10 yr Benchmark G-Sec,INDEX,,,2209.67,2211.82,2209.67,2210.52,,,
-2023-12-11,Nifty 10 yr Benchmark G-Sec,INDEX,,,2211.46,2211.46,2208.56,2209.24,,,

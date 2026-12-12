@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty50 PR 2x Leverage,INDEX,,,13140.85,13516.15,13100.8,13483.05,,,
 2026-12-10,Nifty50 PR 2x Leverage,INDEX,,,13455.25,13577.25,13260.6,13276.25,,,
 2026-12-09,Nifty50 PR 2x Leverage,INDEX,,,13506.15,13614.45,13404.45,13532.7,,,
 2026-12-08,Nifty50 PR 2x Leverage,INDEX,,,13453.5,13720.95,13444.4,13505.7,,,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty50 PR 2x Leverage,INDEX,,,11256.9,11363.0,11225.9,11333.3,,,
 2023-12-13,Nifty50 PR 2x Leverage,INDEX,,,11067.9,11088.45,10899.0,11064.35,,,
 2023-12-12,Nifty50 PR 2x Leverage,INDEX,,,11164.35,11184.85,11004.2,11045.3,,,
-2023-12-11,Nifty50 PR 2x Leverage,INDEX,,,11109.95,11173.95,11074.65,11143.7,,,

@@ -1,0 +1,2 @@
+trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,TRAVELPLUS,EQUITY,EQ,INE077301021,173.9,174.89,142.2,169.09,175.0,14960788.0,2466611413.16

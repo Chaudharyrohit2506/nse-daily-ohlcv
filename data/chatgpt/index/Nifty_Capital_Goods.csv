@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty Capital Goods,INDEX,,,,,,15861.9,,144589091.0,
 2026-12-10,Nifty Capital Goods,INDEX,,,,,,15921.5,,127300032.0,
 2026-12-09,Nifty Capital Goods,INDEX,,,,,,15948.87,,123587242.0,
 2026-12-08,Nifty Capital Goods,INDEX,,,,,,15993.8,,149471933.0,

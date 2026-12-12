@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty Non-Cyclical Consumer,INDEX,,,15764.5,15968.15,15725.9,15965.2,,534977638.0,
 2026-12-10,Nifty Non-Cyclical Consumer,INDEX,,,15937.3,15976.85,15817.35,15852.15,,399751230.0,
 2026-12-09,Nifty Non-Cyclical Consumer,INDEX,,,15879.2,15986.8,15829.0,15928.6,,553882205.0,
 2026-12-08,Nifty Non-Cyclical Consumer,INDEX,,,15807.65,16003.95,15803.2,15877.95,,328529624.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty Non-Cyclical Consumer,INDEX,,,,,,13131.02,,174055565.0,
 2023-12-13,Nifty Non-Cyclical Consumer,INDEX,,,,,,13058.07,,107869762.0,
 2023-12-12,Nifty Non-Cyclical Consumer,INDEX,,,,,,12977.64,,157794808.0,
-2023-12-11,Nifty Non-Cyclical Consumer,INDEX,,,,,,13031.37,,102198403.0,

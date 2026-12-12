@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty 50 Arbitrage,INDEX,,,,,,2777.3,,,
 2026-12-10,Nifty 50 Arbitrage,INDEX,,,,,,2775.24,,,
 2026-12-09,Nifty 50 Arbitrage,INDEX,,,,,,2776.32,,,
 2026-12-08,Nifty 50 Arbitrage,INDEX,,,,,,2771.73,,,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty 50 Arbitrage,INDEX,,,,,,2241.9,,,
 2023-12-13,Nifty 50 Arbitrage,INDEX,,,,,,2244.24,,,
 2023-12-12,Nifty 50 Arbitrage,INDEX,,,,,,2243.48,,,
-2023-12-11,Nifty 50 Arbitrage,INDEX,,,,,,2245.4,,,

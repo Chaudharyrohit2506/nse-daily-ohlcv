@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty India New Age Consumption,INDEX,,,12224.3,12417.0,12188.45,12414.95,,760785784.0,
 2026-12-10,Nifty India New Age Consumption,INDEX,,,12354.0,12395.9,12280.15,12299.55,,725834927.0,
 2026-12-09,Nifty India New Age Consumption,INDEX,,,12303.5,12394.35,12297.5,12348.6,,1062575474.0,
 2026-12-08,Nifty India New Age Consumption,INDEX,,,12229.65,12369.75,12227.65,12323.35,,583771105.0,

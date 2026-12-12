@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty India Manufacturing,INDEX,,,16035.7,16182.75,16001.15,16166.3,,260635674.0,
 2026-12-10,Nifty India Manufacturing,INDEX,,,16236.25,16336.1,16116.8,16131.2,,251555159.0,
 2026-12-09,Nifty India Manufacturing,INDEX,,,16269.85,16306.95,16180.1,16240.6,,247021964.0,
 2026-12-08,Nifty India Manufacturing,INDEX,,,16220.1,16368.4,16218.4,16290.55,,338857309.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty India Manufacturing,INDEX,,,10652.5,10656.1,10605.7,10637.35,,234565452.0,
 2023-12-13,Nifty India Manufacturing,INDEX,,,10530.6,10603.95,10479.4,10591.15,,199805691.0,
 2023-12-12,Nifty India Manufacturing,INDEX,,,10610.65,10615.65,10462.05,10507.15,,204009526.0,
-2023-12-11,Nifty India Manufacturing,INDEX,,,10537.35,10583.0,10497.6,10572.95,,231554703.0,

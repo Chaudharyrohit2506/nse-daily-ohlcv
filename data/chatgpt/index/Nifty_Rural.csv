@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty Rural,INDEX,,,15215.5,15422.55,15165.45,15411.8,,509171566.0,
 2026-12-10,Nifty Rural,INDEX,,,15327.9,15446.65,15262.4,15281.6,,506830069.0,
 2026-12-09,Nifty Rural,INDEX,,,15405.05,15437.9,15286.8,15359.1,,639809543.0,
 2026-12-08,Nifty Rural,INDEX,,,15384.6,15554.3,15379.95,15417.8,,1667835410.0,

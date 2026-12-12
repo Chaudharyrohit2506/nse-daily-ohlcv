@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty Midcap 50,INDEX,,,17863.4,18069.3,17833.25,18043.35,,543985861.0,
 2026-12-10,Nifty Midcap 50,INDEX,,,18130.5,18187.55,17971.35,17991.35,,361929542.0,
 2026-12-09,Nifty Midcap 50,INDEX,,,18149.2,18207.35,18092.55,18135.4,,572275287.0,
 2026-12-08,Nifty Midcap 50,INDEX,,,18058.4,18209.65,18056.45,18189.05,,279233358.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty Midcap 50,INDEX,,,12904.2,13023.35,12890.4,13000.7,,859428396.0,
 2023-12-13,Nifty Midcap 50,INDEX,,,12694.9,12827.2,12657.7,12815.55,,673523710.0,
 2023-12-12,Nifty Midcap 50,INDEX,,,12724.35,12748.5,12581.4,12650.35,,453555496.0,
-2023-12-11,Nifty Midcap 50,INDEX,,,12650.55,12696.5,12622.6,12684.7,,505470530.0,

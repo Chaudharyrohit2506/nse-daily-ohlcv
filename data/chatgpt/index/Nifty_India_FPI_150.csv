@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty India FPI 150,INDEX,,,1610.3,1628.5,1607.5,1626.95,,995042052.0,
 2026-12-10,Nifty India FPI 150,INDEX,,,1631.2,1637.6,1617.65,1618.9,,1062626807.0,
 2026-12-09,Nifty India FPI 150,INDEX,,,1634.25,1638.35,1627.75,1634.2,,1391185473.0,
 2026-12-08,Nifty India FPI 150,INDEX,,,1629.45,1644.95,1628.75,1635.15,,2193542461.0,

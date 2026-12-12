@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty Commercial & Transport Services,INDEX,,,,,,13832.54,,51647289.0,
 2026-12-10,Nifty Commercial & Transport Services,INDEX,,,,,,13796.23,,51464077.0,
 2026-12-09,Nifty Commercial & Transport Services,INDEX,,,,,,13998.39,,35026394.0,
 2026-12-08,Nifty Commercial & Transport Services,INDEX,,,,,,13890.61,,43229841.0,

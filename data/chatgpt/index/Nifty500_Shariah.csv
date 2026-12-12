@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty500 Shariah,INDEX,,,7097.15,7143.15,7085.8,7133.4,,828245045.0,
 2026-12-10,Nifty500 Shariah,INDEX,,,7186.05,7194.55,7131.05,7135.35,,1066431380.0,
 2026-12-09,Nifty500 Shariah,INDEX,,,7166.3,7196.5,7162.05,7194.85,,741257183.0,
 2026-12-08,Nifty500 Shariah,INDEX,,,7124.05,7192.55,7109.05,7161.9,,472608883.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty500 Shariah,INDEX,,,,,,6170.86,,941163071.0,
 2023-12-13,Nifty500 Shariah,INDEX,,,,,,6095.81,,536326467.0,
 2023-12-12,Nifty500 Shariah,INDEX,,,,,,6097.01,,619458750.0,
-2023-12-11,Nifty500 Shariah,INDEX,,,,,,6115.11,,556443248.0,

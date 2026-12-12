@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,Nifty Midcap150 Momentum 50,INDEX,,,63838.55,64338.8,63617.3,64236.25,,449564933.0,
 2026-12-10,Nifty Midcap150 Momentum 50,INDEX,,,64791.85,65105.9,64276.8,64397.4,,486760703.0,
 2026-12-09,Nifty Midcap150 Momentum 50,INDEX,,,64802.55,65125.75,64588.95,64807.1,,468800872.0,
 2026-12-08,Nifty Midcap150 Momentum 50,INDEX,,,64440.4,65044.3,64421.35,64939.95,,433126409.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-14,Nifty Midcap150 Momentum 50,INDEX,,,,,,49367.58,,819494085.0,
 2023-12-13,Nifty Midcap150 Momentum 50,INDEX,,,,,,48991.52,,567141635.0,
 2023-12-12,Nifty Midcap150 Momentum 50,INDEX,,,,,,48034.58,,387528534.0,
-2023-12-11,Nifty Midcap150 Momentum 50,INDEX,,,,,,48166.18,,535494305.0,

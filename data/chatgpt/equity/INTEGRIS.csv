@@ -1,0 +1,2 @@
+trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-11,INTEGRIS,EQUITY,EQ,INE05GT01023,480.0,526.8,480.0,503.55,473.0,14913408.0,7485538733.35
