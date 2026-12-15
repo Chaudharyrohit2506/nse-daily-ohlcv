@@ -1,2 +1,3 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-14,SKCIL,EQUITY,EQ,INE260E01014,107.92,107.92,101.27,107.92,89.94,51815.0,5572973.64
 2026-12-11,SKCIL,EQUITY,EQ,INE260E01014,76.0,89.94,76.0,89.94,74.95,12815.0,1098099.5

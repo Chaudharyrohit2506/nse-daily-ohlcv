@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-14,Nifty 50 Futures TR Index,INDEX,,,,,,27811.35,,,
 2026-12-11,Nifty 50 Futures TR Index,INDEX,,,,,,27885.44,,,
 2026-12-10,Nifty 50 Futures TR Index,INDEX,,,,,,27691.72,,,
 2026-12-09,Nifty 50 Futures TR Index,INDEX,,,,,,27929.87,,,
@@ -732,6 +733,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-19,Nifty 50 Futures TR Index,INDEX,,,,,,23048.74,,,
 2023-12-18,Nifty 50 Futures TR Index,INDEX,,,,,,22990.2,,,
 2023-12-15,Nifty 50 Futures TR Index,INDEX,,,,,,23062.17,,,
-2023-12-14,Nifty 50 Futures TR Index,INDEX,,,,,,22812.31,,,
-2023-12-13,Nifty 50 Futures TR Index,INDEX,,,,,,22493.84,,,
-2023-12-12,Nifty 50 Futures TR Index,INDEX,,,,,,22477.7,,,

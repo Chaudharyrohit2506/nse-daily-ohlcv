@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-14,Nifty Infrastructure,INDEX,,,9395.2,9421.9,9317.25,9367.75,,208205401.0,
 2026-12-11,Nifty Infrastructure,INDEX,,,9267.0,9393.55,9246.65,9374.95,,221639670.0,
 2026-12-10,Nifty Infrastructure,INDEX,,,9424.2,9465.8,9299.2,9311.75,,295375520.0,
 2026-12-09,Nifty Infrastructure,INDEX,,,9446.7,9491.0,9368.55,9437.65,,334662477.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-19,Nifty Infrastructure,INDEX,,,7192.4,7211.55,7145.4,7185.6,,188346595.0,
 2023-12-18,Nifty Infrastructure,INDEX,,,7154.2,7167.0,7126.7,7158.3,,198402202.0,
 2023-12-15,Nifty Infrastructure,INDEX,,,7104.45,7151.8,7089.4,7141.3,,282714280.0,
-2023-12-14,Nifty Infrastructure,INDEX,,,7072.05,7091.85,7035.25,7082.15,,235160491.0,
-2023-12-13,Nifty Infrastructure,INDEX,,,6954.7,7024.85,6941.9,7015.35,,223053390.0,
-2023-12-12,Nifty Infrastructure,INDEX,,,6991.55,6996.25,6917.9,6943.1,,157978179.0,
