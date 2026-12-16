@@ -1,0 +1,2 @@
+trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-16,VERITASFIN,EQUITY,EQ,INE448U01011,325.0,348.0,308.75,312.8,351.0,5821490.0,1923790706.2

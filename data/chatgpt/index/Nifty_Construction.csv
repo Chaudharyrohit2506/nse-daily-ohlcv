@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-16,Nifty Construction,INDEX,,,,,,10961.05,,40832753.0,
 2026-12-15,Nifty Construction,INDEX,,,,,,11022.02,,57489715.0,
 2026-12-14,Nifty Construction,INDEX,,,,,,11003.68,,61110933.0,
 2026-12-11,Nifty Construction,INDEX,,,,,,11032.59,,62749836.0,
