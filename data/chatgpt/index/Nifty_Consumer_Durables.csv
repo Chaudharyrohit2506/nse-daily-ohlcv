@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-15,Nifty Consumer Durables,INDEX,,,38290.25,38594.75,38125.9,38329.5,,19661956.0,
 2026-12-14,Nifty Consumer Durables,INDEX,,,38412.9,38467.85,37803.85,38152.75,,19999491.0,
 2026-12-11,Nifty Consumer Durables,INDEX,,,37981.6,38272.2,37469.8,38226.4,,36617228.0,
 2026-12-10,Nifty Consumer Durables,INDEX,,,38501.15,38849.85,38173.8,38247.2,,16543338.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-20,Nifty Consumer Durables,INDEX,,,30805.55,31195.65,30154.15,30239.1,,33845932.0,
 2023-12-19,Nifty Consumer Durables,INDEX,,,30489.75,30773.75,30449.75,30711.2,,21079294.0,
 2023-12-18,Nifty Consumer Durables,INDEX,,,30321.2,30572.3,30237.0,30461.0,,14984615.0,
-2023-12-15,Nifty Consumer Durables,INDEX,,,30423.45,30483.8,30274.75,30306.3,,10853773.0,

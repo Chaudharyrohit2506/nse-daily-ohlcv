@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-15,Nifty500 Healthcare,INDEX,,,24426.5,24535.7,24210.95,24505.15,,49213279.0,
 2026-12-14,Nifty500 Healthcare,INDEX,,,24116.6,24332.15,24113.5,24296.3,,43927514.0,
 2026-12-11,Nifty500 Healthcare,INDEX,,,23904.0,24138.75,23835.7,23987.05,,31695080.0,
 2026-12-10,Nifty500 Healthcare,INDEX,,,24108.15,24199.6,23945.4,23978.35,,32750841.0,

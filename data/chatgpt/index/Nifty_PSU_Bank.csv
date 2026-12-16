@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-15,Nifty PSU Bank,INDEX,,,9591.4,9669.3,9562.1,9591.45,,121479980.0,
 2026-12-14,Nifty PSU Bank,INDEX,,,9760.5,9782.05,9524.4,9593.9,,192280765.0,
 2026-12-11,Nifty PSU Bank,INDEX,,,9745.3,9849.1,9640.7,9848.75,,144915981.0,
 2026-12-10,Nifty PSU Bank,INDEX,,,9799.7,9929.65,9775.85,9790.1,,259511645.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-20,Nifty PSU Bank,INDEX,,,5795.95,5811.1,5512.3,5532.85,,374623024.0,
 2023-12-19,Nifty PSU Bank,INDEX,,,5733.8,5807.7,5660.25,5765.75,,368212065.0,
 2023-12-18,Nifty PSU Bank,INDEX,,,5757.0,5792.2,5690.35,5720.35,,324877216.0,
-2023-12-15,Nifty PSU Bank,INDEX,,,5674.0,5772.95,5589.6,5762.6,,332078115.0,

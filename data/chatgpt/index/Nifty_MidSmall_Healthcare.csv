@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-15,Nifty MidSmall Healthcare,INDEX,,,58506.4,58858.2,58087.2,58707.9,,37821725.0,
 2026-12-14,Nifty MidSmall Healthcare,INDEX,,,57904.0,58367.85,57792.25,58231.85,,30483183.0,
 2026-12-11,Nifty MidSmall Healthcare,INDEX,,,57418.7,57908.85,57373.95,57615.55,,20079942.0,
 2026-12-10,Nifty MidSmall Healthcare,INDEX,,,58083.25,58301.6,57519.4,57606.5,,23545383.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-20,Nifty MidSmall Healthcare,INDEX,,,,,,28885.37,,32279688.0,
 2023-12-19,Nifty MidSmall Healthcare,INDEX,,,,,,29554.29,,28370703.0,
 2023-12-18,Nifty MidSmall Healthcare,INDEX,,,,,,29521.95,,29328360.0,
-2023-12-15,Nifty MidSmall Healthcare,INDEX,,,,,,29448.7,,32016315.0,

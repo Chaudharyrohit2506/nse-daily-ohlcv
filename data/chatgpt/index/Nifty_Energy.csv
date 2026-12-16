@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-15,Nifty Energy,INDEX,,,36650.9,36654.6,36316.5,36348.45,,290910778.0,
 2026-12-14,Nifty Energy,INDEX,,,36855.4,36973.1,36473.0,36657.0,,246151352.0,
 2026-12-11,Nifty Energy,INDEX,,,36522.5,36820.15,36393.75,36702.1,,292954182.0,
 2026-12-10,Nifty Energy,INDEX,,,37058.5,37245.3,36688.75,36734.0,,319191832.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-20,Nifty Energy,INDEX,,,33236.4,33574.1,32077.35,32151.6,,217059744.0,
 2023-12-19,Nifty Energy,INDEX,,,32754.25,33126.2,32496.45,33036.15,,126782660.0,
 2023-12-18,Nifty Energy,INDEX,,,32640.05,32640.05,32393.85,32521.25,,112906200.0,
-2023-12-15,Nifty Energy,INDEX,,,32313.2,32675.65,32095.75,32580.65,,192187628.0,

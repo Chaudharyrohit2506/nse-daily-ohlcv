@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-15,Nifty100 Liquid 15,INDEX,,,8172.6,8175.3,8097.75,8112.7,,97695691.0,
 2026-12-14,Nifty100 Liquid 15,INDEX,,,8189.4,8199.25,8101.8,8150.0,,91618214.0,
 2026-12-11,Nifty100 Liquid 15,INDEX,,,8100.95,8207.05,8087.15,8194.4,,129252250.0,
 2026-12-10,Nifty100 Liquid 15,INDEX,,,8240.9,8257.95,8140.4,8149.3,,130346990.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-20,Nifty100 Liquid 15,INDEX,,,5824.1,5836.25,5664.35,5680.3,,116335965.0,
 2023-12-19,Nifty100 Liquid 15,INDEX,,,5823.05,5827.6,5773.55,5807.2,,87042026.0,
 2023-12-18,Nifty100 Liquid 15,INDEX,,,5788.1,5812.0,5767.0,5796.0,,96358331.0,
-2023-12-15,Nifty100 Liquid 15,INDEX,,,5732.15,5796.75,5715.55,5785.2,,182147823.0,
