@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,Nifty50 USD,INDEX,,,9656.1,9690.05,9541.3,9632.24,,,
 2026-12-16,Nifty50 USD,INDEX,,,9753.1,9942.45,9633.6,9656.1,,,
 2026-12-15,Nifty50 USD,INDEX,,,9747.4,9818.1,9662.4,9753.11,,,
 2026-12-14,Nifty50 USD,INDEX,,,9717.8,9774.7,9577.65,9747.38,,,

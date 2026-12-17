@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,Nifty Consumer Durables,INDEX,,,38031.3,38169.65,37523.55,38008.35,,33199953.0,
 2026-12-16,Nifty Consumer Durables,INDEX,,,38301.0,38384.4,37973.05,38026.2,,22950074.0,
 2026-12-15,Nifty Consumer Durables,INDEX,,,38290.25,38594.75,38125.9,38329.5,,19661956.0,
 2026-12-14,Nifty Consumer Durables,INDEX,,,38412.9,38467.85,37803.85,38152.75,,19999491.0,

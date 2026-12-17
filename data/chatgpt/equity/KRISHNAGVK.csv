@@ -1,0 +1,2 @@
+trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,KRISHNAGVK,EQUITY,EQ,INE586B01026,299.7,300.15,292.6,293.6,297.55,18858.0,5562025.9

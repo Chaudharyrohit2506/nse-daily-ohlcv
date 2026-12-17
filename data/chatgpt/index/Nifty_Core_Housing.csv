@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,Nifty Core Housing,INDEX,,,15212.35,15236.75,15046.75,15178.9,,40726873.0,
 2026-12-16,Nifty Core Housing,INDEX,,,15311.6,15358.95,15201.65,15226.05,,35573500.0,
 2026-12-15,Nifty Core Housing,INDEX,,,15440.2,15459.2,15256.65,15324.35,,28705728.0,
 2026-12-14,Nifty Core Housing,INDEX,,,15399.15,15476.8,15297.25,15364.1,,34147787.0,

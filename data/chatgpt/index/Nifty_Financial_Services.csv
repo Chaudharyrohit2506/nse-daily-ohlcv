@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,Nifty Financial Services,INDEX,,,28489.65,28606.9,28334.4,28552.8,,110187420.0,
 2026-12-16,Nifty Financial Services,INDEX,,,28712.2,28841.5,28514.5,28568.75,,102112397.0,
 2026-12-15,Nifty Financial Services,INDEX,,,29045.65,29137.3,28786.55,28859.9,,109042391.0,
 2026-12-14,Nifty Financial Services,INDEX,,,29013.8,29095.4,28766.1,28977.75,,86742581.0,

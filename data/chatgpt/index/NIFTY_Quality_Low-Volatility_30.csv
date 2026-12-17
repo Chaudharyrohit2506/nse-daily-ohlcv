@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,NIFTY Quality Low-Volatility 30,INDEX,,,17486.25,17537.35,17351.95,17508.75,,115323631.0,
 2026-12-16,NIFTY Quality Low-Volatility 30,INDEX,,,17528.8,17598.7,17491.95,17516.5,,96728785.0,
 2026-12-15,NIFTY Quality Low-Volatility 30,INDEX,,,17651.4,17651.4,17501.2,17601.9,,109821565.0,
 2026-12-14,NIFTY Quality Low-Volatility 30,INDEX,,,17613.65,17653.4,17499.25,17575.85,,88920158.0,

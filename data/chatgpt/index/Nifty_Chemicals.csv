@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,Nifty Chemicals,INDEX,,,29360.55,29495.2,29131.3,29453.75,,8953600.0,
 2026-12-16,Nifty Chemicals,INDEX,,,29584.15,29743.15,29307.15,29328.1,,11255483.0,
 2026-12-15,Nifty Chemicals,INDEX,,,29792.0,29800.9,29545.65,29650.3,,11884894.0,
 2026-12-14,Nifty Chemicals,INDEX,,,29786.25,29880.4,29484.8,29660.55,,12720097.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,Nifty1000 Equal Weight,INDEX,,,,,,8101.31,,2915272960.0,
 2026-12-16,Nifty1000 Equal Weight,INDEX,,,,,,8078.86,,3226774050.0,
 2026-12-15,Nifty1000 Equal Weight,INDEX,,,,,,8131.36,,3606371764.0,
 2026-12-14,Nifty1000 Equal Weight,INDEX,,,,,,8142.61,,3490235745.0,

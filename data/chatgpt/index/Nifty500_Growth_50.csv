@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,Nifty500 Growth 50,INDEX,,,,,,34643.71,,153478868.0,
 2026-12-16,Nifty500 Growth 50,INDEX,,,,,,34339.47,,131328021.0,
 2026-12-15,Nifty500 Growth 50,INDEX,,,,,,34450.4,,87739686.0,
 2026-12-14,Nifty500 Growth 50,INDEX,,,,,,34532.37,,80395678.0,

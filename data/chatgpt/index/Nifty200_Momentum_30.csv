@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-17,Nifty200 Momentum 30,INDEX,,,30261.85,30413.8,30181.0,30387.7,,345610868.0,
 2026-12-16,Nifty200 Momentum 30,INDEX,,,30314.85,30604.3,30167.4,30213.95,,486162841.0,
 2026-12-15,Nifty200 Momentum 30,INDEX,,,30469.35,30529.1,30209.35,30425.85,,555252567.0,
 2026-12-14,Nifty200 Momentum 30,INDEX,,,30422.3,30447.95,30227.8,30379.95,,471320299.0,
