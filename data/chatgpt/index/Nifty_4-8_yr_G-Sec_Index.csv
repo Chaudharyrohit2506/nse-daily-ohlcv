@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-18,Nifty 4-8 yr G-Sec Index,INDEX,,,3340.91,3340.95,3338.33,3340.05,,,
 2026-12-17,Nifty 4-8 yr G-Sec Index,INDEX,,,3343.73,3343.77,3340.31,3340.31,,,
 2026-12-16,Nifty 4-8 yr G-Sec Index,INDEX,,,3343.75,3343.79,3341.13,3343.14,,,
 2026-12-15,Nifty 4-8 yr G-Sec Index,INDEX,,,3341.73,3343.16,3341.73,3343.16,,,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-21,Nifty 4-8 yr G-Sec Index,INDEX,,,2740.92,2742.85,2740.05,2740.05,,,
 2023-12-20,Nifty 4-8 yr G-Sec Index,INDEX,,,2740.55,2741.02,2740.39,2740.39,,,
 2023-12-19,Nifty 4-8 yr G-Sec Index,INDEX,,,2742.19,2742.39,2740.02,2740.02,,,
-2023-12-18,Nifty 4-8 yr G-Sec Index,INDEX,,,2742.15,2742.36,2740.59,2741.66,,,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-18,Nifty India Digital,INDEX,,,8930.0,8974.0,8856.5,8972.9,,622676087.0,
 2026-12-17,Nifty India Digital,INDEX,,,8923.05,8959.15,8874.2,8898.8,,465667085.0,
 2026-12-16,Nifty India Digital,INDEX,,,9058.65,9064.25,8939.15,8971.7,,542280617.0,
 2026-12-15,Nifty India Digital,INDEX,,,9123.3,9149.5,9038.45,9100.3,,645621437.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-21,Nifty India Digital,INDEX,,,6956.65,7132.7,6923.5,7114.85,,419805221.0,
 2023-12-20,Nifty India Digital,INDEX,,,7284.4,7330.05,6990.1,7025.95,,632904470.0,
 2023-12-19,Nifty India Digital,INDEX,,,7305.5,7317.3,7230.4,7257.45,,420020247.0,
-2023-12-18,Nifty India Digital,INDEX,,,7235.55,7305.1,7185.2,7289.35,,557964252.0,

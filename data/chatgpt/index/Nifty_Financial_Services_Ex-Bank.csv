@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-18,Nifty Financial Services Ex-Bank,INDEX,,,31981.25,32277.65,31729.4,32276.7,,160753166.0,
 2026-12-17,Nifty Financial Services Ex-Bank,INDEX,,,31837.0,31954.0,31533.75,31779.35,,94203519.0,
 2026-12-16,Nifty Financial Services Ex-Bank,INDEX,,,32000.35,32182.85,31832.25,31930.2,,73986162.0,
 2026-12-15,Nifty Financial Services Ex-Bank,INDEX,,,32479.75,32536.35,32062.8,32148.6,,79886213.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-21,Nifty Financial Services Ex-Bank,INDEX,,,,,,22002.83,,106500901.0,
 2023-12-20,Nifty Financial Services Ex-Bank,INDEX,,,,,,21984.29,,129294461.0,
 2023-12-19,Nifty Financial Services Ex-Bank,INDEX,,,,,,22622.5,,79572537.0,
-2023-12-18,Nifty Financial Services Ex-Bank,INDEX,,,,,,22662.18,,88569895.0,

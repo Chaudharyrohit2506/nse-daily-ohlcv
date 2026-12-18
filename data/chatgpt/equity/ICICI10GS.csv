@@ -1,3 +1,2 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
 2023-12-19,ICICI10GS,EQUITY,EQ,INF109KC18O0,222.0,222.5,222.0,222.5,,618.0,137495.68
-2023-12-18,ICICI10GS,EQUITY,EQ,INF109KC18O0,222.0,222.25,222.0,222.25,,303.0,67341.25

@@ -1,3 +1,2 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
 2023-12-19,ICICIAUTO,EQUITY,EQ,INF109KC1Y49,184.73,184.73,182.0,182.33,,52699.0,9607479.3
-2023-12-18,ICICIAUTO,EQUITY,EQ,INF109KC1Y49,183.67,184.5,182.19,183.7,,33074.0,6070993.22

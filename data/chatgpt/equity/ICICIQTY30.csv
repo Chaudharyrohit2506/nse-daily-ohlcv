@@ -1,3 +1,2 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
 2023-12-19,ICICIQTY30,EQUITY,EQ,INF109KC15T5,179.95,181.2,178.97,181.2,,188.0,33827.86
-2023-12-18,ICICIQTY30,EQUITY,EQ,INF109KC15T5,179.65,181.0,179.45,180.24,,578.0,104255.06
