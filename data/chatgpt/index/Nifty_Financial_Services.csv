@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty Financial Services,INDEX,,,28720.05,28762.25,28427.9,28439.7,,101285996.0,
 2026-12-18,Nifty Financial Services,INDEX,,,28654.25,28789.3,28453.1,28707.2,,182959939.0,
 2026-12-17,Nifty Financial Services,INDEX,,,28489.65,28606.9,28334.4,28552.8,,110187420.0,
 2026-12-16,Nifty Financial Services,INDEX,,,28712.2,28841.5,28514.5,28568.75,,102112397.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-27,Nifty Financial Services,INDEX,,,21316.0,21491.7,21306.05,21465.7,,96380591.0,
 2023-12-26,Nifty Financial Services,INDEX,,,21240.35,21303.6,21192.9,21261.65,,106448184.0,
 2023-12-22,Nifty Financial Services,INDEX,,,21339.25,21413.5,21138.45,21197.15,,130719262.0,
-2023-12-21,Nifty Financial Services,INDEX,,,21087.25,21359.25,20996.45,21326.0,,138576133.0,
-2023-12-20,Nifty Financial Services,INDEX,,,21518.35,21552.35,21096.75,21201.25,,145277116.0,
-2023-12-19,Nifty Financial Services,INDEX,,,21476.85,21491.05,21337.15,21434.45,,97916403.0,

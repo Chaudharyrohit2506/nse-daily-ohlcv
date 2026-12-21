@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty IPO,INDEX,,,2543.2,2543.8,2510.95,2522.7,,173927141.0,
 2026-12-18,Nifty IPO,INDEX,,,2516.6,2546.0,2516.6,2542.4,,276272110.0,
 2026-12-17,Nifty IPO,INDEX,,,2490.5,2515.55,2479.6,2511.9,,182304995.0,
 2026-12-16,Nifty IPO,INDEX,,,2486.85,2506.7,2482.0,2487.0,,167517420.0,

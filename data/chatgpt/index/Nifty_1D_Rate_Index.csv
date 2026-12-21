@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty 1D Rate Index,INDEX,,,,,,2640.78,,,
 2026-12-18,Nifty 1D Rate Index,INDEX,,,,,,2639.49,,,
 2026-12-17,Nifty 1D Rate Index,INDEX,,,,,,2639.06,,,
 2026-12-16,Nifty 1D Rate Index,INDEX,,,,,,2638.63,,,
@@ -732,6 +733,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-27,Nifty 1D Rate Index,INDEX,,,,,,2221.52,,,
 2023-12-26,Nifty 1D Rate Index,INDEX,,,,,,2221.11,,,
 2023-12-22,Nifty 1D Rate Index,INDEX,,,,,,2219.46,,,
-2023-12-21,Nifty 1D Rate Index,INDEX,,,,,,2219.05,,,
-2023-12-20,Nifty 1D Rate Index,INDEX,,,,,,2218.63,,,
-2023-12-19,Nifty 1D Rate Index,INDEX,,,,,,2218.22,,,

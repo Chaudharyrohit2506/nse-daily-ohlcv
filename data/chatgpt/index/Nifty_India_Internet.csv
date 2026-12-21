@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty India Internet,INDEX,,,1518.9,1522.1,1503.55,1507.5,,173860767.0,
 2026-12-18,Nifty India Internet,INDEX,,,1507.5,1524.65,1501.85,1522.8,,270842680.0,
 2026-12-17,Nifty India Internet,INDEX,,,1508.7,1508.85,1482.05,1505.55,,178195937.0,
 2026-12-16,Nifty India Internet,INDEX,,,1508.95,1512.15,1497.4,1504.75,,178729005.0,

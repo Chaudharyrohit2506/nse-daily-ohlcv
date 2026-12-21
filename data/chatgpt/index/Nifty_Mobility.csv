@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty Mobility,INDEX,,,23834.5,23852.05,23527.65,23601.6,,202291935.0,
 2026-12-18,Nifty Mobility,INDEX,,,23813.95,23887.4,23668.65,23824.1,,259419513.0,
 2026-12-17,Nifty Mobility,INDEX,,,23854.25,23854.25,23535.7,23827.45,,225377776.0,
 2026-12-16,Nifty Mobility,INDEX,,,24008.7,24146.1,23854.5,23880.5,,268324678.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-27,Nifty Mobility,INDEX,,,,,,15568.26,,151123819.0,
 2023-12-26,Nifty Mobility,INDEX,,,,,,15407.41,,187346070.0,
 2023-12-22,Nifty Mobility,INDEX,,,,,,15288.63,,249309066.0,
-2023-12-21,Nifty Mobility,INDEX,,,,,,15123.08,,202324621.0,
-2023-12-20,Nifty Mobility,INDEX,,,,,,15009.3,,225991569.0,
-2023-12-19,Nifty Mobility,INDEX,,,,,,15448.07,,211096979.0,

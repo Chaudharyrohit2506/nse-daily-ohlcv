@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty200 Alpha 30,INDEX,,,26516.55,26555.7,26063.95,26138.65,,470442716.0,
 2026-12-18,Nifty200 Alpha 30,INDEX,,,26522.35,26554.35,26331.1,26550.2,,609076482.0,
 2026-12-17,Nifty200 Alpha 30,INDEX,,,26252.75,26355.8,26128.75,26327.6,,380998082.0,
 2026-12-16,Nifty200 Alpha 30,INDEX,,,26462.3,26611.95,26177.0,26210.85,,688277628.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-27,Nifty200 Alpha 30,INDEX,,,,,,20457.96,,230917597.0,
 2023-12-26,Nifty200 Alpha 30,INDEX,,,,,,20380.54,,217719188.0,
 2023-12-22,Nifty200 Alpha 30,INDEX,,,,,,20187.9,,192153992.0,
-2023-12-21,Nifty200 Alpha 30,INDEX,,,,,,20196.46,,270403494.0,
-2023-12-20,Nifty200 Alpha 30,INDEX,,,,,,19857.92,,313659607.0,
-2023-12-19,Nifty200 Alpha 30,INDEX,,,,,,20705.4,,231081928.0,

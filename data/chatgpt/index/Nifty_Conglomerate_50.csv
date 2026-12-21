@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty Conglomerate 50,INDEX,,,14922.4,14928.15,14749.6,14786.1,,452026326.0,
 2026-12-18,Nifty Conglomerate 50,INDEX,,,14884.95,14937.7,14811.5,14906.7,,575707062.0,
 2026-12-17,Nifty Conglomerate 50,INDEX,,,14848.05,14895.4,14772.4,14839.75,,343018114.0,
 2026-12-16,Nifty Conglomerate 50,INDEX,,,14969.0,15040.0,14886.95,14909.65,,433376616.0,

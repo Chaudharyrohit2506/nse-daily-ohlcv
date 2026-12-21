@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty Commodities,INDEX,,,9166.35,9177.25,9042.5,9061.5,,157893348.0,
 2026-12-18,Nifty Commodities,INDEX,,,9163.1,9198.85,9122.45,9171.95,,284000740.0,
 2026-12-17,Nifty Commodities,INDEX,,,9144.65,9162.45,9077.65,9136.3,,145655403.0,
 2026-12-16,Nifty Commodities,INDEX,,,9208.9,9253.1,9143.25,9153.85,,171538737.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-27,Nifty Commodities,INDEX,,,7614.9,7652.45,7586.4,7640.65,,274779999.0,
 2023-12-26,Nifty Commodities,INDEX,,,7509.05,7577.95,7503.95,7565.95,,214831899.0,
 2023-12-22,Nifty Commodities,INDEX,,,7460.85,7494.3,7408.9,7470.45,,218124208.0,
-2023-12-21,Nifty Commodities,INDEX,,,7263.75,7435.6,7234.4,7422.35,,241212417.0,
-2023-12-20,Nifty Commodities,INDEX,,,7584.45,7610.2,7305.7,7321.35,,330540729.0,
-2023-12-19,Nifty Commodities,INDEX,,,7537.45,7560.1,7465.85,7543.3,,215164892.0,

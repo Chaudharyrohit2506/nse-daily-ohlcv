@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty500 Flexicap Quality 30,INDEX,,,10283.35,10306.35,10217.0,10255.8,,96826440.0,
 2026-12-18,Nifty500 Flexicap Quality 30,INDEX,,,10236.4,10291.9,10148.75,10291.9,,111012810.0,
 2026-12-17,Nifty500 Flexicap Quality 30,INDEX,,,10135.85,10204.15,10077.25,10184.25,,113351291.0,
 2026-12-16,Nifty500 Flexicap Quality 30,INDEX,,,10251.3,10272.9,10157.65,10167.25,,88686500.0,

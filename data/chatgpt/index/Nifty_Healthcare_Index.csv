@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-21,Nifty Healthcare Index,INDEX,,,19281.45,19291.95,18985.2,19031.8,,30884693.0,
 2026-12-18,Nifty Healthcare Index,INDEX,,,19086.8,19344.9,18920.75,19296.25,,40532547.0,
 2026-12-17,Nifty Healthcare Index,INDEX,,,18785.35,19075.55,18721.9,19024.9,,29297487.0,
 2026-12-16,Nifty Healthcare Index,INDEX,,,18787.45,19001.3,18732.55,18785.4,,25643044.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-27,Nifty Healthcare Index,INDEX,,,10510.9,10547.3,10464.05,10533.2,,21486705.0,
 2023-12-26,Nifty Healthcare Index,INDEX,,,10372.1,10488.1,10363.05,10482.95,,25871513.0,
 2023-12-22,Nifty Healthcare Index,INDEX,,,10314.8,10412.65,10277.55,10353.15,,31501818.0,
-2023-12-21,Nifty Healthcare Index,INDEX,,,10133.1,10290.8,10017.1,10262.65,,25248010.0,
-2023-12-20,Nifty Healthcare Index,INDEX,,,10415.6,10422.0,10160.9,10181.7,,26350285.0,
-2023-12-19,Nifty Healthcare Index,INDEX,,,10387.5,10419.95,10284.25,10366.6,,23312503.0,
