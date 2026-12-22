@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-22,NIFTY100 Enhanced ESG,INDEX,,,5191.85,5205.1,5116.5,5163.1,,354853116.0,
 2026-12-21,NIFTY100 Enhanced ESG,INDEX,,,5233.45,5239.4,5185.55,5193.3,,422569348.0,
 2026-12-18,NIFTY100 Enhanced ESG,INDEX,,,5232.55,5244.4,5201.25,5229.65,,519972346.0,
 2026-12-17,NIFTY100 Enhanced ESG,INDEX,,,5220.1,5235.6,5193.35,5223.8,,360169756.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-28,NIFTY100 Enhanced ESG,INDEX,,,,,,4226.98,,518686901.0,
 2023-12-27,NIFTY100 Enhanced ESG,INDEX,,,,,,4213.5,,326027997.0,
 2023-12-26,NIFTY100 Enhanced ESG,INDEX,,,,,,4173.79,,321765052.0,
-2023-12-22,NIFTY100 Enhanced ESG,INDEX,,,,,,4152.38,,463498273.0,

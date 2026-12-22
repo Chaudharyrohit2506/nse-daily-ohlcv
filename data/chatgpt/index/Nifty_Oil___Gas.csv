@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-22,Nifty Oil & Gas,INDEX,,,10940.55,10958.6,10832.85,10958.6,,41327315.0,
 2026-12-21,Nifty Oil & Gas,INDEX,,,10989.1,11042.25,10926.15,10957.1,,60372239.0,
 2026-12-18,Nifty Oil & Gas,INDEX,,,10942.6,11075.9,10898.95,11029.2,,71462270.0,
 2026-12-17,Nifty Oil & Gas,INDEX,,,10905.7,10939.1,10828.65,10939.1,,55050112.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-28,Nifty Oil & Gas,INDEX,,,9433.55,9625.55,9401.45,9588.75,,229901200.0,
 2023-12-27,Nifty Oil & Gas,INDEX,,,9477.3,9491.4,9376.0,9399.4,,117165259.0,
 2023-12-26,Nifty Oil & Gas,INDEX,,,9316.3,9451.05,9290.5,9427.05,,189209221.0,
-2023-12-22,Nifty Oil & Gas,INDEX,,,9249.05,9297.4,9213.25,9287.05,,187858892.0,

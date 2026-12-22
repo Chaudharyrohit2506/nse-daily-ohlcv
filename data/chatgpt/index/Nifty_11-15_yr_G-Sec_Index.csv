@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-22,Nifty 11-15 yr G-Sec Index,INDEX,,,3381.76,3381.78,3374.08,3374.73,,,
 2026-12-21,Nifty 11-15 yr G-Sec Index,INDEX,,,3383.87,3387.21,3381.11,3381.11,,,
 2026-12-18,Nifty 11-15 yr G-Sec Index,INDEX,,,3381.03,3382.51,3377.73,3381.87,,,
 2026-12-17,Nifty 11-15 yr G-Sec Index,INDEX,,,3386.52,3386.53,3378.32,3380.38,,,
@@ -732,4 +733,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-28,Nifty 11-15 yr G-Sec Index,INDEX,,,2757.59,2759.11,2755.09,2755.87,,,
 2023-12-27,Nifty 11-15 yr G-Sec Index,INDEX,,,2759.76,2760.73,2757.05,2757.05,,,
 2023-12-26,Nifty 11-15 yr G-Sec Index,INDEX,,,2759.4,2760.46,2758.48,2759.21,,,
-2023-12-22,Nifty 11-15 yr G-Sec Index,INDEX,,,2758.35,2758.35,2755.98,2757.21,,,

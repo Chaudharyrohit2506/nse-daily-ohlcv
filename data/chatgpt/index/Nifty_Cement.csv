@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-22,Nifty Cement,INDEX,,,13315.35,13316.85,13102.65,13208.85,,6944474.0,
 2026-12-21,Nifty Cement,INDEX,,,13590.35,13597.2,13268.9,13303.6,,7059870.0,
 2026-12-18,Nifty Cement,INDEX,,,13670.35,13670.95,13500.65,13615.5,,7107575.0,
 2026-12-17,Nifty Cement,INDEX,,,13693.7,13713.6,13539.6,13638.0,,4540434.0,

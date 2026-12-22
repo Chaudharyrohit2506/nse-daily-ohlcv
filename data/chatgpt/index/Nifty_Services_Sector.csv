@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-22,Nifty Services Sector,INDEX,,,33222.05,33326.25,32750.75,33049.15,,204168072.0,
 2026-12-21,Nifty Services Sector,INDEX,,,33344.0,33400.0,33106.05,33181.0,,186665910.0,
 2026-12-18,Nifty Services Sector,INDEX,,,33346.15,33419.7,33125.2,33335.7,,322530089.0,
 2026-12-17,Nifty Services Sector,INDEX,,,33228.75,33382.55,33082.6,33295.85,,186823235.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-28,Nifty Services Sector,INDEX,,,27776.1,27839.7,27708.85,27771.0,,261371869.0,
 2023-12-27,Nifty Services Sector,INDEX,,,27486.4,27710.45,27475.3,27677.0,,143409472.0,
 2023-12-26,Nifty Services Sector,INDEX,,,27347.3,27467.65,27271.8,27415.5,,174545899.0,
-2023-12-22,Nifty Services Sector,INDEX,,,27351.6,27433.25,27197.8,27341.6,,261808251.0,

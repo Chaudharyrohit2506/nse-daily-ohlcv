@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-22,Nifty Pharma,INDEX,,,31321.6,31460.85,31133.9,31460.85,,27632701.0,
 2026-12-21,Nifty Pharma,INDEX,,,31672.95,31687.95,31143.5,31227.5,,32262780.0,
 2026-12-18,Nifty Pharma,INDEX,,,31336.95,31769.55,31084.4,31693.9,,43246380.0,
 2026-12-17,Nifty Pharma,INDEX,,,30782.25,31306.75,30677.2,31231.5,,30042324.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-28,Nifty Pharma,INDEX,,,16698.1,16894.1,16617.35,16860.85,,28726227.0,
 2023-12-27,Nifty Pharma,INDEX,,,16609.0,16690.9,16530.45,16655.95,,20504756.0,
 2023-12-26,Nifty Pharma,INDEX,,,16418.6,16580.65,16385.7,16562.6,,24416106.0,
-2023-12-22,Nifty Pharma,INDEX,,,16312.5,16500.9,16281.45,16394.35,,29445887.0,

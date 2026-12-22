@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-22,Nifty MidSmall IT & Telecom,INDEX,,,10307.4,10408.65,10160.9,10259.6,,33980742.0,
 2026-12-21,Nifty MidSmall IT & Telecom,INDEX,,,10312.85,10374.9,10236.0,10320.15,,33197227.0,
 2026-12-18,Nifty MidSmall IT & Telecom,INDEX,,,10266.5,10346.95,10190.75,10346.95,,48294537.0,
 2026-12-17,Nifty MidSmall IT & Telecom,INDEX,,,10270.9,10319.95,10213.1,10232.7,,50545253.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2023-12-28,Nifty MidSmall IT & Telecom,INDEX,,,,,,9630.29,,213837017.0,
 2023-12-27,Nifty MidSmall IT & Telecom,INDEX,,,,,,9643.46,,196431553.0,
 2023-12-26,Nifty MidSmall IT & Telecom,INDEX,,,,,,9634.54,,431091301.0,
-2023-12-22,Nifty MidSmall IT & Telecom,INDEX,,,,,,9675.47,,341844647.0,
