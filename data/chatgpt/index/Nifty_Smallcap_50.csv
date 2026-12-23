@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-23,Nifty Smallcap 50,INDEX,,,10005.75,10139.45,10001.05,10139.45,,152193184.0,
 2026-12-22,Nifty Smallcap 50,INDEX,,,10101.8,10109.1,9904.45,10007.05,,155395248.0,
 2026-12-21,Nifty Smallcap 50,INDEX,,,10205.9,10209.45,10091.7,10111.3,,152410182.0,
 2026-12-18,Nifty Smallcap 50,INDEX,,,10174.5,10229.0,10132.55,10226.9,,131148516.0,

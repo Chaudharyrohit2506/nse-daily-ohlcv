@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-23,Nifty500 Low Volatility 50,INDEX,,,22775.4,22827.1,22680.85,22827.1,,107268446.0,
 2026-12-22,Nifty500 Low Volatility 50,INDEX,,,22853.15,22876.2,22588.95,22811.95,,109423937.0,
 2026-12-21,Nifty500 Low Volatility 50,INDEX,,,23065.65,23066.65,22805.5,22849.9,,105896412.0,
 2026-12-18,Nifty500 Low Volatility 50,INDEX,,,22965.25,23113.3,22811.0,23093.6,,168371044.0,

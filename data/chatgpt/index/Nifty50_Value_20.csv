@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-23,Nifty50 Value 20,INDEX,,,12396.55,12432.65,12337.65,12423.85,,131989596.0,
 2026-12-22,Nifty50 Value 20,INDEX,,,12441.2,12467.9,12295.1,12415.4,,142275035.0,
 2026-12-21,Nifty50 Value 20,INDEX,,,12521.85,12547.6,12422.75,12431.3,,141741583.0,
 2026-12-18,Nifty50 Value 20,INDEX,,,12524.2,12582.3,12443.25,12537.95,,206026608.0,

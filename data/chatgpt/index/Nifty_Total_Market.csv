@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-23,Nifty Total Market,INDEX,,,13376.25,13450.4,13351.05,13450.4,,2764948361.0,
 2026-12-22,Nifty Total Market,INDEX,,,13471.85,13475.85,13274.3,13399.1,,3111554444.0,
 2026-12-21,Nifty Total Market,INDEX,,,13589.25,13599.5,13458.1,13474.2,,2766507657.0,
 2026-12-18,Nifty Total Market,INDEX,,,13568.0,13618.35,13494.95,13590.1,,3523699988.0,

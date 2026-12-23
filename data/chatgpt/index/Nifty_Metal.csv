@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-23,Nifty Metal,INDEX,,,11420.7,11453.25,11357.55,11433.3,,63951952.0,
 2026-12-22,Nifty Metal,INDEX,,,11470.45,11471.9,11325.75,11417.95,,67638909.0,
 2026-12-21,Nifty Metal,INDEX,,,11591.8,11609.2,11430.8,11450.3,,155137009.0,
 2026-12-18,Nifty Metal,INDEX,,,11686.55,11713.15,11615.35,11638.2,,207374478.0,
