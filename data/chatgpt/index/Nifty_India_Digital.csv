@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty India Digital,INDEX,,,8844.5,8845.35,8688.3,8702.75,,425810454.0,
 2026-12-23,Nifty India Digital,INDEX,,,8886.6,8917.35,8818.6,8872.05,,517193066.0,
 2026-12-22,Nifty India Digital,INDEX,,,8952.2,9008.3,8792.0,8895.1,,512385624.0,
 2026-12-21,Nifty India Digital,INDEX,,,8961.7,8997.95,8899.6,8947.35,,448679966.0,

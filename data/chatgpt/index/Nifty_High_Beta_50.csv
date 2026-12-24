@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty High Beta 50,INDEX,,,4212.3,4226.95,4180.9,4184.35,,433388327.0,
 2026-12-23,Nifty High Beta 50,INDEX,,,4171.55,4216.9,4168.2,4216.9,,654737530.0,
 2026-12-22,Nifty High Beta 50,INDEX,,,4219.1,4222.8,4136.3,4184.4,,649551835.0,
 2026-12-21,Nifty High Beta 50,INDEX,,,4283.85,4286.85,4215.7,4223.4,,631158766.0,

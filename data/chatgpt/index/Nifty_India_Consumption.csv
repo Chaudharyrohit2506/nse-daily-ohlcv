@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty India Consumption,INDEX,,,12299.1,12310.7,12123.55,12139.0,,60341659.0,
 2026-12-23,Nifty India Consumption,INDEX,,,12240.85,12319.7,12201.4,12319.7,,65456246.0,
 2026-12-22,Nifty India Consumption,INDEX,,,12329.0,12347.6,12170.95,12276.35,,71327721.0,
 2026-12-21,Nifty India Consumption,INDEX,,,12386.2,12391.45,12285.45,12345.9,,72399681.0,

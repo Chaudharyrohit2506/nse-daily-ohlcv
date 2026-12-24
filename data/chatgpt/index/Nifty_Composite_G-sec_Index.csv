@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty Composite G-sec Index,INDEX,,,3145.93,3146.49,3141.62,3141.62,,,
 2026-12-23,Nifty Composite G-sec Index,INDEX,,,3138.93,3145.32,3138.38,3145.32,,,
 2026-12-22,Nifty Composite G-sec Index,INDEX,,,3143.46,3143.47,3137.2,3138.32,,,
 2026-12-21,Nifty Composite G-sec Index,INDEX,,,3148.05,3150.58,3142.85,3142.85,,,

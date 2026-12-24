@@ -1,0 +1,2 @@
+trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,CARLINDIA,EQUITY,EQ,INE2PJK01022,509.0,526.0,495.05,503.8,425.0,73231917.0,37522948933.15

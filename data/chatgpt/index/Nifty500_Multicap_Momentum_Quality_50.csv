@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty500 Multicap Momentum Quality 50,INDEX,,,41363.55,41423.8,40882.5,40911.8,,117244450.0,
 2026-12-23,Nifty500 Multicap Momentum Quality 50,INDEX,,,41157.7,41354.65,41077.4,41354.65,,139664346.0,
 2026-12-22,Nifty500 Multicap Momentum Quality 50,INDEX,,,41648.4,41666.6,40809.25,41214.25,,112650144.0,
 2026-12-21,Nifty500 Multicap Momentum Quality 50,INDEX,,,41789.55,41965.2,41578.9,41656.9,,137173000.0,

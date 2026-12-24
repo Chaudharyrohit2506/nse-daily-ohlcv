@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty PSE,INDEX,,,9535.8,9571.5,9442.4,9478.3,,110764572.0,
 2026-12-23,Nifty PSE,INDEX,,,9522.05,9573.25,9476.3,9546.8,,132551670.0,
 2026-12-22,Nifty PSE,INDEX,,,9544.6,9552.6,9429.95,9550.6,,120479614.0,
 2026-12-21,Nifty PSE,INDEX,,,9579.15,9627.9,9539.75,9559.85,,140705098.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty India Tourism,INDEX,,,8240.25,8267.75,8043.55,8163.0,,32723730.0,
 2026-12-23,Nifty India Tourism,INDEX,,,8177.75,8242.45,8171.75,8242.45,,43784791.0,
 2026-12-22,Nifty India Tourism,INDEX,,,8361.65,8377.0,8170.45,8236.9,,43012945.0,
 2026-12-21,Nifty India Tourism,INDEX,,,8416.85,8421.4,8322.3,8388.25,,42632158.0,

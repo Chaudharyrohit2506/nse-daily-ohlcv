@@ -1,0 +1,2 @@
+trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,APPLCONTNR,EQUITY,EQ,INE1HT701013,850.0,1008.0,836.65,974.0,819.0,5855303.0,5242114385.45

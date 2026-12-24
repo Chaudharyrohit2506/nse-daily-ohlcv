@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty Hospitals,INDEX,,,,,,4667.85,,6433659.0,
 2026-12-23,Nifty Hospitals,INDEX,,,,,,4689.73,,6745788.0,
 2026-12-22,Nifty Hospitals,INDEX,,,,,,4694.87,,5656679.0,
 2026-12-21,Nifty Hospitals,INDEX,,,,,,4702.81,,8668537.0,

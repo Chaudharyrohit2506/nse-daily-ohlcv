@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty500 LargeMidSmall Equal-Cap Weighted,INDEX,,,18554.7,18562.3,18411.8,18420.3,,2322587835.0,
 2026-12-23,Nifty500 LargeMidSmall Equal-Cap Weighted,INDEX,,,18450.95,18569.75,18428.55,18569.75,,2317827788.0,
 2026-12-22,Nifty500 LargeMidSmall Equal-Cap Weighted,INDEX,,,18599.3,18602.75,18301.75,18476.8,,2613200551.0,
 2026-12-21,Nifty500 LargeMidSmall Equal-Cap Weighted,INDEX,,,18774.15,18783.6,18580.7,18604.7,,2290639243.0,

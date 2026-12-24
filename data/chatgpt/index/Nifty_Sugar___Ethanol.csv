@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty Sugar & Ethanol,INDEX,,,,,,2275.57,,9111705.0,
 2026-12-23,Nifty Sugar & Ethanol,INDEX,,,,,,2284.47,,10787472.0,
 2026-12-22,Nifty Sugar & Ethanol,INDEX,,,,,,2282.13,,17582142.0,
 2026-12-21,Nifty Sugar & Ethanol,INDEX,,,,,,2327.34,,11563695.0,

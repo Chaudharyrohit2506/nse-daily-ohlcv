@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-24,Nifty AI Catalysts,INDEX,,,,,,1010.69,,426541272.0,
 2026-12-23,Nifty AI Catalysts,INDEX,,,,,,1017.66,,514635949.0,
 2026-12-22,Nifty AI Catalysts,INDEX,,,,,,1017.53,,493299297.0,
 2026-12-21,Nifty AI Catalysts,INDEX,,,,,,1026.3,,471677172.0,
