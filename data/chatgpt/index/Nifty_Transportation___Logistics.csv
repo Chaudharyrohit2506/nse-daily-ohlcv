@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-28,Nifty Transportation & Logistics,INDEX,,,26302.4,26407.4,26180.7,26386.65,,125761013.0,
 2026-12-24,Nifty Transportation & Logistics,INDEX,,,26573.65,26640.35,26260.45,26276.25,,106398502.0,
 2026-12-23,Nifty Transportation & Logistics,INDEX,,,26287.35,26647.95,26239.7,26647.65,,133129002.0,
 2026-12-22,Nifty Transportation & Logistics,INDEX,,,26513.25,26548.6,26127.6,26369.15,,167871276.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-02,Nifty Transportation & Logistics,INDEX,,,,,,17633.65,,172731657.0,
 2024-01-01,Nifty Transportation & Logistics,INDEX,,,,,,17756.59,,157881910.0,
 2023-12-29,Nifty Transportation & Logistics,INDEX,,,,,,17732.31,,222412206.0,
-2023-12-28,Nifty Transportation & Logistics,INDEX,,,,,,17523.04,,149772887.0,
-2023-12-27,Nifty Transportation & Logistics,INDEX,,,,,,17416.59,,95068436.0,
-2023-12-26,Nifty Transportation & Logistics,INDEX,,,,,,17212.57,,80881741.0,

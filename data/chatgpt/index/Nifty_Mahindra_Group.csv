@@ -78,6 +78,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-02,Nifty Mahindra Group,INDEX,,,,,,22418.87,,15078873.0,
 2024-01-01,Nifty Mahindra Group,INDEX,,,,,,22840.53,,8015308.0,
 2023-12-29,Nifty Mahindra Group,INDEX,,,,,,22835.39,,12427952.0,
-2023-12-28,Nifty Mahindra Group,INDEX,,,,,,22922.06,,15855275.0,
-2023-12-27,Nifty Mahindra Group,INDEX,,,,,,22585.4,,8869977.0,
-2023-12-26,Nifty Mahindra Group,INDEX,,,,,,22372.15,,9079051.0,

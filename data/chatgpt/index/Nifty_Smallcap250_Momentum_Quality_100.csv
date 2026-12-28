@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-28,Nifty Smallcap250 Momentum Quality 100,INDEX,,,48414.15,48431.55,47977.7,48408.2,,114115547.0,
 2026-12-24,Nifty Smallcap250 Momentum Quality 100,INDEX,,,48677.35,48756.8,48421.3,48458.0,,181263730.0,
 2026-12-23,Nifty Smallcap250 Momentum Quality 100,INDEX,,,48197.15,48684.65,48152.85,48684.65,,239240358.0,
 2026-12-22,Nifty Smallcap250 Momentum Quality 100,INDEX,,,48700.85,48715.2,47843.8,48207.7,,187426246.0,
@@ -734,6 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-02,Nifty Smallcap250 Momentum Quality 100,INDEX,,,,,,41572.37,,332503509.0,
 2024-01-01,Nifty Smallcap250 Momentum Quality 100,INDEX,,,,,,41675.13,,319474671.0,
 2023-12-29,Nifty Smallcap250 Momentum Quality 100,INDEX,,,,,,41504.0,,319224130.0,
-2023-12-28,Nifty Smallcap250 Momentum Quality 100,INDEX,,,,,,41340.91,,462874212.0,
-2023-12-27,Nifty Smallcap250 Momentum Quality 100,INDEX,,,,,,41154.45,,288904542.0,
-2023-12-26,Nifty Smallcap250 Momentum Quality 100,INDEX,,,,,,41080.35,,369866444.0,
