@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-29,Nifty India Select 5 Corporate Groups (MAATR),INDEX,,,37189.45,37277.65,36882.4,37075.5,,407456667.0,
 2026-12-28,Nifty India Select 5 Corporate Groups (MAATR),INDEX,,,37174.0,37275.1,36965.0,37272.0,,458470009.0,
 2026-12-24,Nifty India Select 5 Corporate Groups (MAATR),INDEX,,,37405.45,37527.8,37102.75,37179.5,,374634730.0,
 2026-12-23,Nifty India Select 5 Corporate Groups (MAATR),INDEX,,,37351.0,37486.35,37200.75,37463.25,,469752432.0,

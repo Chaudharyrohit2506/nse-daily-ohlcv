@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-29,Nifty Bank,INDEX,,,63490.3,63522.9,62541.5,62849.75,,434904459.0,
 2026-12-28,Nifty Bank,INDEX,,,62871.75,63404.55,62438.3,63391.75,,1016375605.0,
 2026-12-24,Nifty Bank,INDEX,,,62907.85,63235.45,62666.0,62977.1,,595264428.0,
 2026-12-23,Nifty Bank,INDEX,,,62609.85,63028.0,62251.2,62990.5,,215940093.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-03,Nifty Bank,INDEX,,,47796.3,47798.75,47481.35,47704.95,,233345158.0,
 2024-01-02,Nifty Bank,INDEX,,,48194.8,48223.55,47689.8,47761.65,,183177683.0,
 2024-01-01,Nifty Bank,INDEX,,,48203.45,48450.0,48044.15,48234.3,,146861652.0,
-2023-12-29,Nifty Bank,INDEX,,,48374.85,48477.7,48091.85,48292.25,,173986713.0,

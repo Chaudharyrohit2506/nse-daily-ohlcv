@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-29,Nifty100 Equal Weight,INDEX,,,34555.3,34619.35,34294.2,34463.4,,710679748.0,
 2026-12-28,Nifty100 Equal Weight,INDEX,,,34451.45,34603.6,34267.45,34603.6,,727308667.0,
 2026-12-24,Nifty100 Equal Weight,INDEX,,,34777.85,34838.95,34459.7,34490.35,,623772212.0,
 2026-12-23,Nifty100 Equal Weight,INDEX,,,34634.25,34833.15,34564.9,34833.15,,770816603.0,
@@ -734,4 +735,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-03,Nifty100 Equal Weight,INDEX,,,26979.1,27018.35,26840.2,26949.35,,696284491.0,
 2024-01-02,Nifty100 Equal Weight,INDEX,,,27005.45,27012.75,26637.85,26906.65,,576351025.0,
 2024-01-01,Nifty100 Equal Weight,INDEX,,,26948.55,27056.95,26888.05,26945.0,,444471950.0,
-2023-12-29,Nifty100 Equal Weight,INDEX,,,26801.25,26897.55,26715.4,26879.7,,643426631.0,
