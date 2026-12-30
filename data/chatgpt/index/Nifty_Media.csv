@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-30,Nifty Media,INDEX,,,1550.85,1579.55,1522.15,1538.4,,35974516.0,
 2026-12-29,Nifty Media,INDEX,,,1558.4,1567.55,1546.3,1549.15,,21085465.0,
 2026-12-28,Nifty Media,INDEX,,,1586.25,1586.4,1557.45,1566.7,,22499943.0,
 2026-12-24,Nifty Media,INDEX,,,1602.1,1605.9,1576.4,1588.5,,42087015.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-30,Nifty MidSmall IT & Telecom,INDEX,,,9953.4,10037.4,9913.5,9921.7,,47176047.0,
 2026-12-29,Nifty MidSmall IT & Telecom,INDEX,,,9935.85,9987.5,9908.15,9957.3,,48333116.0,
 2026-12-28,Nifty MidSmall IT & Telecom,INDEX,,,9937.65,9987.0,9836.25,9951.4,,38964718.0,
 2026-12-24,Nifty MidSmall IT & Telecom,INDEX,,,10211.0,10220.05,9934.25,9944.9,,82369502.0,

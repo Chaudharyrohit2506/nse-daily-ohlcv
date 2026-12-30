@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-30,Nifty Midcap Select,INDEX,,,14141.75,14231.95,14018.5,14090.6,,580491083.0,
 2026-12-29,Nifty Midcap Select,INDEX,,,14221.0,14262.15,14104.65,14197.25,,435500105.0,
 2026-12-28,Nifty Midcap Select,INDEX,,,14172.35,14242.25,14085.15,14241.4,,1137582166.0,
 2026-12-24,Nifty Midcap Select,INDEX,,,14260.55,14298.35,14120.1,14182.95,,614494598.0,
