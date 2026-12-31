@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-31,Nifty500 Multifactor MQVLv 50,INDEX,,,29486.7,29695.15,29320.35,29695.15,,118326045.0,
 2026-12-30,Nifty500 Multifactor MQVLv 50,INDEX,,,29789.5,30067.55,29424.95,29562.35,,273390797.0,
 2026-12-29,Nifty500 Multifactor MQVLv 50,INDEX,,,29833.75,29907.1,29659.5,29790.0,,185976694.0,
 2026-12-28,Nifty500 Multifactor MQVLv 50,INDEX,,,29777.9,29864.75,29591.9,29864.75,,174112959.0,

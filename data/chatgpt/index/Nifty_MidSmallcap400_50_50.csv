@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-31,Nifty MidSmallcap400 50:50,INDEX,,,19976.0,20122.5,19806.25,20118.3,,1634118497.0,
 2026-12-30,Nifty MidSmallcap400 50:50,INDEX,,,20216.25,20344.9,19934.5,19985.35,,2119022195.0,
 2026-12-29,Nifty MidSmallcap400 50:50,INDEX,,,20247.1,20336.15,20182.35,20230.7,,1594515056.0,
 2026-12-28,Nifty MidSmallcap400 50:50,INDEX,,,20242.3,20264.0,20082.55,20264.0,,2013832625.0,

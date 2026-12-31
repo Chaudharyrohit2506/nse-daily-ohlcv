@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-31,Nifty500 Quality 50,INDEX,,,18670.15,18857.0,18563.8,18857.0,,250025543.0,
 2026-12-30,Nifty500 Quality 50,INDEX,,,18877.1,19033.0,18598.05,18598.05,,246611402.0,
 2026-12-29,Nifty500 Quality 50,INDEX,,,18945.85,18990.15,18850.3,18934.85,,126414691.0,
 2026-12-28,Nifty500 Quality 50,INDEX,,,18956.9,18982.0,18779.9,18982.0,,204204258.0,

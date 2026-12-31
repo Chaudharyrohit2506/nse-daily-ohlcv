@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-31,Nifty 8-13 yr G-Sec,INDEX,,,3045.6,3045.62,3039.78,3041.07,,,
 2026-12-30,Nifty 8-13 yr G-Sec,INDEX,,,3040.44,3045.64,3040.44,3045.02,,,
 2026-12-29,Nifty 8-13 yr G-Sec,INDEX,,,3046.33,3046.59,3040.44,3040.44,,,
 2026-12-28,Nifty 8-13 yr G-Sec,INDEX,,,3047.47,3049.01,3045.75,3045.75,,,

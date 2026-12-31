@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-31,Nifty MidSmallcap 400,INDEX,,,20457.4,20606.65,20294.45,20603.85,,1634118497.0,
 2026-12-30,Nifty MidSmallcap 400,INDEX,,,20676.3,20809.5,20410.3,20463.8,,2119022195.0,
 2026-12-29,Nifty MidSmallcap 400,INDEX,,,20709.85,20791.05,20634.55,20695.25,,1594515056.0,
 2026-12-28,Nifty MidSmallcap 400,INDEX,,,20687.05,20729.6,20536.55,20729.6,,2013832625.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-31,Nifty Energy,INDEX,,,35597.25,36067.95,35495.8,36065.6,,250115026.0,
 2026-12-30,Nifty Energy,INDEX,,,36046.8,36355.95,35341.65,35647.0,,415527828.0,
 2026-12-29,Nifty Energy,INDEX,,,36098.4,36182.9,35890.65,36061.7,,340131919.0,
 2026-12-28,Nifty Energy,INDEX,,,36032.65,36210.45,35715.85,36210.45,,411149436.0,

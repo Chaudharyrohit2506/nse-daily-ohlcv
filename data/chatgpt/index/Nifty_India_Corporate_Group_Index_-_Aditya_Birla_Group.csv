@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-31,Nifty India Corporate Group Index - Aditya Birla Group,INDEX,,,,,,9160.29,,435467083.0,
 2026-12-30,Nifty India Corporate Group Index - Aditya Birla Group,INDEX,,,,,,9174.39,,1038608852.0,
 2026-12-29,Nifty India Corporate Group Index - Aditya Birla Group,INDEX,,,,,,9189.19,,295914852.0,
 2026-12-28,Nifty India Corporate Group Index - Aditya Birla Group,INDEX,,,,,,9276.95,,357401931.0,

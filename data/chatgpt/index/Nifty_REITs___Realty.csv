@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2026-12-31,Nifty REITs & Realty,INDEX,,,1926.9,1941.95,1918.7,1940.65,,9717714.0,
 2026-12-30,Nifty REITs & Realty,INDEX,,,1928.0,1944.8,1926.15,1926.45,,19123039.0,
 2026-12-29,Nifty REITs & Realty,INDEX,,,1927.4,1932.75,1922.8,1927.25,,6631677.0,
 2026-12-28,Nifty REITs & Realty,INDEX,,,1924.2,1932.3,1915.0,1932.3,,10291459.0,
