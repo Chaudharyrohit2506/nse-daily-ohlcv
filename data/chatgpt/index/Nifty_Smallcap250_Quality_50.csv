@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Smallcap250 Quality 50,INDEX,,,24091.4,24261.35,24053.4,24230.5,,37214102.0,
 2026-12-31,Nifty Smallcap250 Quality 50,INDEX,,,24044.85,24247.55,23804.5,24221.2,,112546625.0,
 2026-12-30,Nifty Smallcap250 Quality 50,INDEX,,,24551.0,24734.35,24080.35,24080.35,,107063089.0,
 2026-12-29,Nifty Smallcap250 Quality 50,INDEX,,,24529.85,24709.1,24452.75,24594.4,,73851661.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty Smallcap250 Quality 50,INDEX,,,,,,23434.55,,102321538.0,
 2024-01-03,Nifty Smallcap250 Quality 50,INDEX,,,,,,23272.63,,162238884.0,
 2024-01-02,Nifty Smallcap250 Quality 50,INDEX,,,,,,23281.67,,213775170.0,
-2024-01-01,Nifty Smallcap250 Quality 50,INDEX,,,,,,23312.13,,200824567.0,

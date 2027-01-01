@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Retail,INDEX,,,,,,3303.17,,159152550.0,
 2026-12-31,Nifty Retail,INDEX,,,,,,3288.98,,95294971.0,
 2026-12-30,Nifty Retail,INDEX,,,,,,3273.21,,160536361.0,
 2026-12-29,Nifty Retail,INDEX,,,,,,3237.79,,85407343.0,

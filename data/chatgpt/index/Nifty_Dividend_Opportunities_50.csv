@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Dividend Opportunities 50,INDEX,,,5732.35,5743.7,5715.6,5727.1,,163053321.0,
 2026-12-31,Nifty Dividend Opportunities 50,INDEX,,,5697.2,5758.05,5689.4,5757.95,,289398047.0,
 2026-12-30,Nifty Dividend Opportunities 50,INDEX,,,5745.4,5791.6,5676.25,5690.7,,516711064.0,
 2026-12-29,Nifty Dividend Opportunities 50,INDEX,,,5757.5,5763.3,5703.75,5738.95,,337758998.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty Dividend Opportunities 50,INDEX,,,5387.65,5402.65,5376.65,5393.8,,590514760.0,
 2024-01-03,Nifty Dividend Opportunities 50,INDEX,,,5376.65,5379.8,5339.9,5361.55,,590153786.0,
 2024-01-02,Nifty Dividend Opportunities 50,INDEX,,,5424.8,5426.5,5340.45,5391.65,,542990583.0,
-2024-01-01,Nifty Dividend Opportunities 50,INDEX,,,5393.15,5438.4,5381.75,5415.2,,489465630.0,

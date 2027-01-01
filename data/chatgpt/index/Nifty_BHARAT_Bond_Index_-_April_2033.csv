@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty BHARAT Bond Index - April 2033,INDEX,,,1274.54,1274.55,1274.53,1274.53,,,
 2026-12-31,Nifty BHARAT Bond Index - April 2033,INDEX,,,1275.22,1275.23,1274.29,1274.29,,,
 2026-12-30,Nifty BHARAT Bond Index - April 2033,INDEX,,,1275.79,1275.8,1274.96,1274.96,,,
 2026-12-29,Nifty BHARAT Bond Index - April 2033,INDEX,,,1276.92,1276.93,1275.53,1275.53,,,

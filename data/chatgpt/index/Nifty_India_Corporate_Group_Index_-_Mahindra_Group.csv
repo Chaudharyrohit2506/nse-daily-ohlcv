@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty India Corporate Group Index - Mahindra Group,INDEX,,,,,,38443.44,,5166479.0,
 2026-12-31,Nifty India Corporate Group Index - Mahindra Group,INDEX,,,,,,38484.15,,7784580.0,
 2026-12-30,Nifty India Corporate Group Index - Mahindra Group,INDEX,,,,,,37794.43,,16670415.0,
 2026-12-29,Nifty India Corporate Group Index - Mahindra Group,INDEX,,,,,,38171.35,,5357758.0,

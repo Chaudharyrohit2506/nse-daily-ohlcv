@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty50 Shariah,INDEX,,,4442.6,4462.4,4432.8,4450.0,,40819147.0,
 2026-12-31,Nifty50 Shariah,INDEX,,,4440.55,4457.25,4409.2,4457.25,,55346654.0,
 2026-12-30,Nifty50 Shariah,INDEX,,,4452.45,4484.45,4427.25,4442.45,,87856010.0,
 2026-12-29,Nifty50 Shariah,INDEX,,,4451.05,4451.4,4417.55,4447.85,,61838792.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty50 Shariah,INDEX,,,,,,4565.39,,127525862.0,
 2024-01-03,Nifty50 Shariah,INDEX,,,,,,4557.97,,123244585.0,
 2024-01-02,Nifty50 Shariah,INDEX,,,,,,4632.74,,111758558.0,
-2024-01-01,Nifty50 Shariah,INDEX,,,,,,4656.07,,63908786.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Capital Markets,INDEX,,,6043.25,6178.05,6034.85,6137.6,,27372829.0,
 2026-12-31,Nifty Capital Markets,INDEX,,,5982.6,6087.05,5941.65,6087.05,,34317023.0,
 2026-12-30,Nifty Capital Markets,INDEX,,,6086.75,6135.7,5964.5,5966.2,,70759297.0,
 2026-12-29,Nifty Capital Markets,INDEX,,,6050.35,6098.05,6008.9,6096.15,,39527950.0,

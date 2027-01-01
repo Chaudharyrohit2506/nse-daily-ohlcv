@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,NIFTY Alpha Low-Volatility 30,INDEX,,,26559.9,26680.65,26475.5,26659.3,,45023840.0,
 2026-12-31,NIFTY Alpha Low-Volatility 30,INDEX,,,26574.45,26650.5,26340.75,26650.5,,78931641.0,
 2026-12-30,NIFTY Alpha Low-Volatility 30,INDEX,,,26773.25,26959.45,26546.55,26643.35,,118665864.0,
 2026-12-29,NIFTY Alpha Low-Volatility 30,INDEX,,,26842.45,26881.25,26623.65,26773.15,,68947609.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,NIFTY Alpha Low-Volatility 30,INDEX,,,23532.25,23644.5,23469.5,23620.95,,173327186.0,
 2024-01-03,NIFTY Alpha Low-Volatility 30,INDEX,,,23405.9,23510.1,23331.75,23453.4,,130142636.0,
 2024-01-02,NIFTY Alpha Low-Volatility 30,INDEX,,,23420.4,23432.65,23189.45,23396.4,,139077924.0,
-2024-01-01,NIFTY Alpha Low-Volatility 30,INDEX,,,23418.5,23440.75,23324.65,23367.95,,76777912.0,

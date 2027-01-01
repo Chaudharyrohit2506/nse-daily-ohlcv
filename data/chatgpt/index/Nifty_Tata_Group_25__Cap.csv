@@ -76,4 +76,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty Tata Group 25% Cap,INDEX,,,,,,14336.03,,100066072.0,
 2024-01-03,Nifty Tata Group 25% Cap,INDEX,,,,,,14216.03,,74526127.0,
 2024-01-02,Nifty Tata Group 25% Cap,INDEX,,,,,,14354.47,,66509716.0,
-2024-01-01,Nifty Tata Group 25% Cap,INDEX,,,,,,14367.19,,48052254.0,

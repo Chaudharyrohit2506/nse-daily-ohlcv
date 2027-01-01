@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Midcap Liquid 15,INDEX,,,16363.35,16550.1,16317.95,16441.4,,391204946.0,
 2026-12-31,Nifty Midcap Liquid 15,INDEX,,,16313.15,16455.3,16160.65,16437.45,,672299532.0,
 2026-12-30,Nifty Midcap Liquid 15,INDEX,,,16375.65,16500.05,16196.65,16267.25,,530036120.0,
 2026-12-29,Nifty Midcap Liquid 15,INDEX,,,16513.05,16575.8,16370.3,16485.2,,413072652.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty Midcap Liquid 15,INDEX,,,10951.7,11122.45,10951.4,11111.6,,108137310.0,
 2024-01-03,Nifty Midcap Liquid 15,INDEX,,,10918.75,10955.25,10813.15,10903.55,,118454702.0,
 2024-01-02,Nifty Midcap Liquid 15,INDEX,,,11004.1,11016.5,10811.3,10910.3,,140886559.0,
-2024-01-01,Nifty Midcap Liquid 15,INDEX,,,10955.9,11005.55,10918.5,10982.45,,123617262.0,

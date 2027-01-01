@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Private Bank,INDEX,,,31162.65,31479.95,31092.35,31374.75,,309450661.0,
 2026-12-31,Nifty Private Bank,INDEX,,,31089.15,31332.4,30987.1,31332.4,,615380074.0,
 2026-12-30,Nifty Private Bank,INDEX,,,31400.25,31575.5,31015.15,31015.15,,535553397.0,
 2026-12-29,Nifty Private Bank,INDEX,,,31548.55,31612.4,31154.35,31287.65,,416598869.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty Private Bank,INDEX,,,24629.8,24902.45,24618.85,24863.6,,116772454.0,
 2024-01-03,Nifty Private Bank,INDEX,,,24592.9,24617.8,24428.7,24576.55,,132535429.0,
 2024-01-02,Nifty Private Bank,INDEX,,,24834.85,24846.3,24532.2,24565.4,,119772777.0,
-2024-01-01,Nifty Private Bank,INDEX,,,24826.55,24956.85,24760.2,24855.35,,82017904.0,

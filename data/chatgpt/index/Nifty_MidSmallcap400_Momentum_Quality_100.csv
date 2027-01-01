@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty MidSmallcap400 Momentum Quality 100,INDEX,,,50353.4,50901.05,50220.95,50719.5,,321233652.0,
 2026-12-31,Nifty MidSmallcap400 Momentum Quality 100,INDEX,,,50719.55,50789.75,50059.65,50685.8,,354685041.0,
 2026-12-30,Nifty MidSmallcap400 Momentum Quality 100,INDEX,,,51745.65,51919.6,50656.65,50705.3,,378894608.0,
 2026-12-29,Nifty MidSmallcap400 Momentum Quality 100,INDEX,,,51933.35,52040.95,51672.3,51891.4,,181084821.0,

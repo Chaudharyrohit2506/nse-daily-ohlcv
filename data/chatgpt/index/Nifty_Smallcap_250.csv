@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Smallcap 250,INDEX,,,17546.65,17685.95,17483.9,17650.0,,782775115.0,
 2026-12-31,Nifty Smallcap 250,INDEX,,,17504.15,17636.9,17323.4,17626.7,,600233666.0,
 2026-12-30,Nifty Smallcap 250,INDEX,,,17793.85,17904.95,17477.7,17521.5,,862862809.0,
 2026-12-29,Nifty Smallcap 250,INDEX,,,17815.25,17923.6,17774.6,17794.3,,859104860.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty Smallcap 250,INDEX,,,14209.25,14297.75,14207.75,14286.3,,1082219316.0,
 2024-01-03,Nifty Smallcap 250,INDEX,,,14142.45,14170.25,14072.2,14141.0,,1174795123.0,
 2024-01-02,Nifty Smallcap 250,INDEX,,,14173.3,14212.6,13960.3,14124.25,,1027487088.0,
-2024-01-01,Nifty Smallcap 250,INDEX,,,14081.9,14167.95,14074.7,14129.7,,823969589.0,

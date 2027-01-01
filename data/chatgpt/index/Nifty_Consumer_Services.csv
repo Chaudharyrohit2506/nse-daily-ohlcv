@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Consumer Services,INDEX,,,,,,3926.5,,224173310.0,
 2026-12-31,Nifty Consumer Services,INDEX,,,,,,3920.33,,163123210.0,
 2026-12-30,Nifty Consumer Services,INDEX,,,,,,3889.52,,237324556.0,
 2026-12-29,Nifty Consumer Services,INDEX,,,,,,3861.94,,106289479.0,

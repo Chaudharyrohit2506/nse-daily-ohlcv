@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty50 PR 1x Inverse,INDEX,,,213.65,214.2,212.5,213.05,,,
 2026-12-31,Nifty50 PR 1x Inverse,INDEX,,,214.4,215.0,212.7,212.7,,,
 2026-12-30,Nifty50 PR 1x Inverse,INDEX,,,212.6,215.1,211.15,214.65,,,
 2026-12-29,Nifty50 PR 1x Inverse,INDEX,,,211.9,214.1,211.7,212.95,,,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty50 PR 1x Inverse,INDEX,,,221.25,221.65,220.45,220.7,,,
 2024-01-03,Nifty50 PR 1x Inverse,INDEX,,,220.65,222.3,220.55,222.1,,,
 2024-01-02,Nifty50 PR 1x Inverse,INDEX,,,219.7,221.65,219.7,220.55,,,
-2024-01-01,Nifty50 PR 1x Inverse,INDEX,,,219.9,220.35,218.85,219.75,,,

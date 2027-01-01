@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty100 Low Volatility 30,INDEX,,,20317.3,20403.9,20264.05,20362.85,,59076126.0,
 2026-12-31,Nifty100 Low Volatility 30,INDEX,,,20325.5,20400.75,20211.0,20400.75,,99855718.0,
 2026-12-30,Nifty100 Low Volatility 30,INDEX,,,20464.65,20638.05,20306.95,20352.7,,164214766.0,
 2026-12-29,Nifty100 Low Volatility 30,INDEX,,,20520.2,20539.2,20351.05,20448.65,,117533356.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty100 Low Volatility 30,INDEX,,,17238.45,17290.1,17194.35,17258.45,,171176056.0,
 2024-01-03,Nifty100 Low Volatility 30,INDEX,,,17224.85,17249.85,17169.85,17194.35,,138526089.0,
 2024-01-02,Nifty100 Low Volatility 30,INDEX,,,17306.05,17313.8,17130.6,17251.85,,115845692.0,
-2024-01-01,Nifty100 Low Volatility 30,INDEX,,,17301.2,17349.35,17244.25,17288.9,,80065814.0,

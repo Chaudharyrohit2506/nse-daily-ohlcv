@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty India Corporate Group Index - Tata Group 25% Cap,INDEX,,,14123.6,14236.55,14060.65,14200.9,,27122417.0,
 2026-12-31,Nifty India Corporate Group Index - Tata Group 25% Cap,INDEX,,,14058.6,14165.55,13957.55,14165.55,,44675574.0,
 2026-12-30,Nifty India Corporate Group Index - Tata Group 25% Cap,INDEX,,,14121.25,14290.55,14007.65,14007.65,,84174305.0,
 2026-12-29,Nifty India Corporate Group Index - Tata Group 25% Cap,INDEX,,,14099.35,14146.4,14019.65,14109.65,,46823586.0,

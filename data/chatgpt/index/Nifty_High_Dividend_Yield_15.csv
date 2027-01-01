@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty High Dividend Yield 15,INDEX,,,,,,21991.62,,38676794.0,
 2026-12-31,Nifty High Dividend Yield 15,INDEX,,,,,,22081.14,,67639928.0,
 2026-12-30,Nifty High Dividend Yield 15,INDEX,,,,,,21873.16,,101381871.0,
 2026-12-29,Nifty High Dividend Yield 15,INDEX,,,,,,21869.73,,76628278.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty MidSmall India Consumption,INDEX,,,18341.15,18389.35,18284.45,18318.5,,97313764.0,
 2026-12-31,Nifty MidSmall India Consumption,INDEX,,,18276.6,18434.6,18135.65,18434.6,,79201038.0,
 2026-12-30,Nifty MidSmall India Consumption,INDEX,,,18247.6,18424.25,18237.65,18248.75,,154909909.0,
 2026-12-29,Nifty MidSmall India Consumption,INDEX,,,18365.85,18405.2,18265.55,18328.25,,68784280.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty MidSmall India Consumption,INDEX,,,,,,15677.54,,60471808.0,
 2024-01-03,Nifty MidSmall India Consumption,INDEX,,,,,,15278.92,,44683658.0,
 2024-01-02,Nifty MidSmall India Consumption,INDEX,,,,,,15190.92,,78089393.0,
-2024-01-01,Nifty MidSmall India Consumption,INDEX,,,,,,15233.54,,37853079.0,

@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Realty,INDEX,,,926.5,934.35,922.2,925.5,,3844580.0,
 2026-12-31,Nifty Realty,INDEX,,,918.0,934.6,909.2,934.55,,6913072.0,
 2026-12-30,Nifty Realty,INDEX,,,916.9,936.15,915.85,916.45,,16533057.0,
 2026-12-29,Nifty Realty,INDEX,,,917.5,921.9,912.0,916.1,,4067062.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty Realty,INDEX,,,791.4,844.4,789.95,841.3,,53113042.0,
 2024-01-03,Nifty Realty,INDEX,,,778.45,790.5,773.75,788.0,,10252533.0,
 2024-01-02,Nifty Realty,INDEX,,,788.45,790.75,774.3,778.45,,8112765.0,
-2024-01-01,Nifty Realty,INDEX,,,781.45,789.0,779.4,786.6,,7052108.0,

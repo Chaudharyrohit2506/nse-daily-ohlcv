@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty High Beta 50,INDEX,,,4121.05,4156.95,4105.1,4146.25,,349406557.0,
 2026-12-31,Nifty High Beta 50,INDEX,,,4101.6,4151.9,4074.8,4151.9,,687159884.0,
 2026-12-30,Nifty High Beta 50,INDEX,,,4164.0,4196.85,4089.2,4098.95,,1392968159.0,
 2026-12-29,Nifty High Beta 50,INDEX,,,4187.55,4194.85,4150.8,4168.65,,530925319.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty High Beta 50,INDEX,,,,,,3511.9,,705735220.0,
 2024-01-03,Nifty High Beta 50,INDEX,,,,,,3447.77,,796211156.0,
 2024-01-02,Nifty High Beta 50,INDEX,,,,,,3427.57,,689825426.0,
-2024-01-01,Nifty High Beta 50,INDEX,,,,,,3429.99,,560905798.0,

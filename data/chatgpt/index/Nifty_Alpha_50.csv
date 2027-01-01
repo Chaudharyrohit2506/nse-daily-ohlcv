@@ -1,4 +1,5 @@
 trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,traded_value
+2027-01-01,Nifty Alpha 50,INDEX,,,50013.85,50753.6,49596.4,50419.55,,501010524.0,
 2026-12-31,Nifty Alpha 50,INDEX,,,51175.6,51200.05,49901.5,50452.75,,684494626.0,
 2026-12-30,Nifty Alpha 50,INDEX,,,53774.6,53800.15,51074.95,51306.15,,1522960650.0,
 2026-12-29,Nifty Alpha 50,INDEX,,,54002.3,54376.15,53610.65,53834.2,,536720272.0,
@@ -736,4 +737,3 @@ trade_date,symbol,asset_type,series,isin,open,high,low,close,prev_close,volume,t
 2024-01-04,Nifty Alpha 50,INDEX,,,42701.9,43111.45,42695.8,43080.2,,472758180.0,
 2024-01-03,Nifty Alpha 50,INDEX,,,42342.85,42648.85,42135.65,42480.35,,565539445.0,
 2024-01-02,Nifty Alpha 50,INDEX,,,42528.1,42625.15,41800.7,42330.5,,516278605.0,
-2024-01-01,Nifty Alpha 50,INDEX,,,42421.65,42579.0,42333.7,42422.35,,480083951.0,
